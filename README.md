@@ -71,9 +71,9 @@ Proyecto en **Luanti** que combina construcción y documentación de un mundo ju
 
 ### Sitio web y Jokxer Collaborators
 
-Mi sitio reúne proyectos y experiencia profesional. En el módulo privado de colaboradores verifiqué **3 de 5 flujos** con una cuenta de prueba: invitación, activación y acceso al panel. Recuperación y suspensión siguen pendientes de validación.
+Mi sitio reúne proyectos y experiencia profesional. En el módulo privado de colaboradores verifiqué **3 de 5 flujos** con una cuenta de prueba: invitación, activación y acceso al panel. La revisión de Fase 2 añadió búsqueda, filtro de auditoría y confirmaciones al panel. Recuperación y suspensión siguen pendientes de validación.
 
-[Sitio profesional](https://jokxer.dev/) · [Implementación y alcance de las pruebas](https://github.com/jokxer8/Jokxer-Portfolio-Showcase)
+[Sitio profesional](https://jokxer.dev/) · [Vitrina y alcance de las pruebas](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) · [Plan Maestro](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/PLAN-MAESTRO.md)
 
 ## Contacto
 
