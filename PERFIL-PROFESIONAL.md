@@ -35,10 +35,12 @@ Leo el avance por hito: **Diseñado** (plan o modelo), **Implementado** (soluci�
 
 ## Explora mi trabajo
 
+Para conocer el trabajo detrás de cada resultado: [mapa académico](https://github.com/jokxer8/soluciones-programacion-academica#mapa-de-cobertura-académica), [método de recuperación de HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md) y [etapas del portal académico](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview#línea-de-desarrollo-del-portal). Cada caso diferencia diseño, pruebas y operación.
+
 | Si buscas… | Empieza por… |
 |---|---|
 | 🎓 Aprender | [Ruta académica 00–15](https://github.com/jokxer8/soluciones-programacion-academica): 11 de 16 materias documentadas. |
-| 📘 Practicar sin terminal | [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples): guías visuales en español. Empieza por [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github). El [capítulo sobre ramas y pull requests](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/github/04-ramas-y-pull-requests.md) muestra cómo revisar y cerrar la práctica completa. |
+| 📘 Practicar sin terminal | [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples): guías visuales en español. Empieza por [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github). La ruta sigue desde el primer repositorio hasta Projects y Releases. |
 | 🧰 Explorar proyectos técnicos | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview) y [proyectos de software](#proyectos-que-puedes-explorar), con avances y pruebas. |
 | 🏰 Explorar el Castillo | [Recorrido visual](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md) y [guías para jugar o montar un servidor propio](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/README.md). |
 | 💼 Evaluar mi trabajo profesional | [Experiencia](#experiencia), [portafolio web](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) y [LinkedIn](https://www.linkedin.com/in/jokxer/). |
@@ -109,7 +111,7 @@ Diseñé y construí un castillo costero para un mundo cooperativo de superviven
 
 Mi sitio [jokxer.dev](https://jokxer.dev/) está publicado y sigue en desarrollo. Reúne las secciones Personal, Profesional, Gamer, Fútbol y Contacto. El código permanece en un repositorio privado. En el [Portfolio Showcase](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) explico el diseño del sitio y los hitos de Collaborators.
 
-Dentro del sitio desarrollo **Jokxer Collaborators**, un módulo privado para administrar portafolios de colaboradores invitados. La Fase 2 implementó autenticación, invitaciones de un solo uso, paneles privados, administración de cuentas y auditoría; el administrador conserva el control de las altas y de la aprobación futura de contenido. No hay autorregistro ni publicación pública de perfiles por ahora.
+Dentro del sitio desarrollo **Jokxer Collaborators**, un módulo privado de cuentas y paneles por invitación, que servirá de base para los portafolios de colaboradores. La Fase 2 implementó autenticación, invitaciones de un solo uso, paneles privados, administración de cuentas y auditoría; el administrador conserva el control de las altas y de la aprobación futura de contenido. No hay autorregistro ni publicación pública de perfiles por ahora.
 
 **Revisión del 28 de noviembre:** incorporé búsqueda, filtro de auditoría, confirmaciones y avisos de cuenta. La recepción de los avisos nuevos sigue por comprobar. [Plan Maestro y fases](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/PLAN-MAESTRO.md).
 
