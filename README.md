@@ -18,6 +18,14 @@ Combino **desarrollo de software, análisis de datos y coordinación de proyecto
 
 ## Proyectos y evidencia
 
+## Mis aportes en tres recorridos
+
+![Software: Reservas de Hotel. Infraestructura: HomeLab. Edición y publicación: portal académico. Cada caso tiene evidencia con alcance distinto.](./assets/diagramas/mapa-de-proyectos-jokxer.svg)
+
+Cada caso responde una pregunta distinta: si una regla de software funciona, si una copia permite recuperar datos o si un sitio provisional está accesible. Abajo están los enlaces y los límites de cada prueba.
+
+[Perfil profesional y más casos](PERFIL-PROFESIONAL.md#proyectos-y-evidencia)
+
 | Proyecto | Qué hice y qué se comprobó |
 |---|---|
 | 🏨 [Reservas de Hotel](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) | Desarrollé un sistema de reservas y validé su funcionamiento en laboratorio: [79 de 79 pruebas funcionales](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md) correctas en la revisión documentada. No equivale a un despliegue real. |
