@@ -51,7 +51,14 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-Creé [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para explicar tareas técnicas con pasos breves, ejemplos ilustrados y una forma de comprobar el resultado. La primera ruta, [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github), ya recorre un ejercicio completo: crear un repositorio, abrir una tarea, guardar un cambio y [revisarlo y fusionarlo desde una rama](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/github/04-ramas-y-pull-requests.md), sin usar la terminal.
+Creé [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) como una biblioteca de guías visuales en español para quienes empiezan en tecnología. Reúne **dos series y 12 capítulos publicados** en un solo repositorio. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, una práctica y una forma de comprobar el resultado.
+
+| Serie | Qué puedes aprender | Publicados |
+|---|---|---:|
+| [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) | Lleva un cambio desde la primera tarea hasta una versión publicada. Aprende también a leer los registros de Actions y a contrastar respuestas en Discussions, sin usar la terminal. | 10 capítulos |
+| [Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux) | Entiende qué es Linux, compara distribuciones, revisa si tu equipo es compatible y prueba sin instalar. La instalación, los controladores y la administración están planificados. | 2 capítulos |
+
+[Catálogo completo](https://github.com/jokxer8/guias-en-palabras-simples#catálogo-de-guías) · [Plan Maestro de la colección](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md)
 
 ### Mi recorrido académico
 
