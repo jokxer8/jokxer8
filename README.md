@@ -64,7 +64,7 @@ Creé [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-sim
 
 ### Mi recorrido académico
 
-[Portafolio didáctico](https://github.com/jokxer8/soluciones-programacion-academica): 11 de 16 materias documentadas, con entregas, explicaciones y evidencias. [Plan Maestro: alcance y próximos hitos](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/PLAN-MAESTRO.md).
+[Portafolio didáctico](https://github.com/jokxer8/soluciones-programacion-academica): **12 de 16 materias documentadas**, con entregas, explicaciones y evidencias. En [Inteligencia de Negocios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios) explico cómo preparé datos, diseñé un modelo estrella y construí indicadores en Power BI. El [caso RegaloMundo](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/06-regalomundo) enlaza el informe, el modelo y el tablero exportado. [Plan Maestro: alcance y próximos hitos](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/PLAN-MAESTRO.md).
 
 ### HomeLab y NAS
 
