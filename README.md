@@ -36,6 +36,8 @@ Cada caso responde una pregunta distinta: si una regla de software funciona, si 
 
 ## Experiencia
 
+**Formación reciente:** completé **CCNA: Introduction to Networks**, de Cisco Networking Academy. [Constancia y alcance](CERTIFICACIONES.md#ccna-introduction-to-networks) · [Prácticas académicas de redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes).
+
 - **Ministerio de Interior y Policía · Reforma Educativa Policial:** apoyo técnico, documental y logístico; contribuí a organizar **más de 1.000 documentos** y a coordinar **tres eventos de alto nivel**.
 - **PUCMM · Centro de Estudios Caribeños:** depuro y estructuro fuentes, preparo bases de datos y creo diagramas y recursos visuales para investigaciones sobre el Caribe y la historia institucional dominicana.
 - **IPES · Admisión y Registro:** coordinación funcional, seguimiento de fases y validación de necesidades con el equipo técnico; Admisión funcional según el corte documentado, Registro en desarrollo.

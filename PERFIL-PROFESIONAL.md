@@ -202,6 +202,8 @@ Comparto estas líneas como parte de mis intereses y trabajo en desarrollo. Los 
 
 ## Formación complementaria e idiomas
 
+**Cisco Networking Academy · CCNA: Introduction to Networks.** Certificado de finalización de curso. [Ficha y prácticas relacionadas](CERTIFICACIONES.md#ccna-introduction-to-networks).
+
 Mi formación complementaria incluye inteligencia artificial y seguridad con Huawei ICT Academy, UML con Universidad de los Andes/Coursera, C# con SoloLearn y cursos de ofimática, logística y gestión de calidad. También cuento con formación en artes gráficas y fotografía en INFOTEP. Hablo español nativo e inglés intermedio.
 
 ---
