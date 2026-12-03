@@ -55,13 +55,13 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **35 capítulos en tres series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
+En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **50 capítulos en tres series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
 
 | Serie | Qué puedes aprender | Publicados |
 |---|---|---:|
 | [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) | Crea tu primer repositorio, revisa y revierte cambios, compara entregas y prepara una plantilla para reportar errores. | 16 capítulos |
 | [Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux) | Pasa de elegir una distribución a practicar en una máquina virtual y entender archivos, permisos, procesos y servicios. | 8 capítulos |
-| [PS Vita y SD2Vita](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita) | Prepara una microSD desde Windows, conserva tus aplicaciones y partidas, y comprueba el resultado. | 11 capítulos |
+| [PlayStation Vita de cero a multiconsola](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita) | Identifica tu consola, migra la microSD, prueba emuladores, organiza tu biblioteca y prepara un respaldo verificable. | 26 capítulos |
 
 [Catálogo completo](https://github.com/jokxer8/guias-en-palabras-simples#catálogo-de-guías) · [Plan Maestro de la colección](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md)
 

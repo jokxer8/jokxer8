@@ -51,7 +51,7 @@ Cada vez disfruto más escribir guías y tutoriales. Aprender a resolver algo es
 
 - **[GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github):** del primer README a revisar cambios, comparar entregas y preparar reportes.
 - **[Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux):** de entender qué es una distribución a observar procesos y servicios en un laboratorio sin tocar el equipo principal.
-- **[PS Vita y SD2Vita](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita):** documentar una migración de almacenamiento y resolver problemas sin poner en riesgo la tarjeta original.
+- **[PlayStation Vita de cero a multiconsola](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita):** 26 capítulos sobre identificación del equipo, migración SD2Vita, diagnóstico de emuladores y verificación de respaldos. La experiencia práctica y los pasos pendientes se señalan por separado.
 
 El [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md) explica qué sabe el lector al entrar, qué practica y cómo decide si está listo para avanzar.
 
