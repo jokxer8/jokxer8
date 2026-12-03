@@ -16,9 +16,11 @@ Combino **desarrollo de software, análisis de datos y coordinación de proyecto
 - **Infraestructura:** Linux, Docker y Nextcloud para desplegar servicios y probar que se pueden recuperar desde una copia.
 - **Coordinación:** seguimiento de entregas, documentación de procesos y validación de necesidades con equipos técnicos.
 
+Cada vez me apasiona más escribir **guías y tutoriales**. Es otra forma de compartir lo que aprendo: explicar por dónde empezar, qué hacer y cómo comprobar si funcionó. Ese trabajo vive en [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples).
+
 ## Proyectos y evidencia
 
-## Mis aportes en tres recorridos
+### Mis aportes en tres recorridos
 
 ![Software: Reservas de Hotel. Infraestructura: HomeLab. Edición y publicación: portal académico. Cada caso tiene evidencia con alcance distinto.](./assets/diagramas/mapa-de-proyectos-jokxer.svg)
 
@@ -53,12 +55,12 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-Creé [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) como una biblioteca de guías visuales en español para quienes empiezan en tecnología. Reúne **tres series y 31 capítulos publicados** en un solo repositorio. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, una práctica y una forma de comprobar el resultado.
+En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **35 capítulos en tres series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
 
 | Serie | Qué puedes aprender | Publicados |
 |---|---|---:|
-| [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) | Lleva un cambio desde la primera tarea hasta una versión, revisa errores en Actions y aprende a revertir cambios. | 14 capítulos |
-| [Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux) | Compara distribuciones, verifica una imagen de instalación, prueba Linux en una máquina virtual y aprende a gestionar archivos y actualizaciones. | 6 capítulos |
+| [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) | Crea tu primer repositorio, revisa y revierte cambios, compara entregas y prepara una plantilla para reportar errores. | 16 capítulos |
+| [Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux) | Pasa de elegir una distribución a practicar en una máquina virtual y entender archivos, permisos, procesos y servicios. | 8 capítulos |
 | [PS Vita y SD2Vita](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita) | Prepara una microSD desde Windows, conserva tus aplicaciones y partidas, y comprueba el resultado. | 11 capítulos |
 
 [Catálogo completo](https://github.com/jokxer8/guias-en-palabras-simples#catálogo-de-guías) · [Plan Maestro de la colección](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md)
@@ -85,7 +87,7 @@ El proyecto reúne trayectoria, bibliografía, investigación y créditos del eq
 
 Proyecto en **Luanti** que combina construcción y documentación de un mundo jugable. El recorrido muestra el recinto y las edificaciones construidas; los planos conceptuales y las misiones pendientes están identificados por separado.
 
-[Documentación pública de Luanti](https://github.com/jokxer8/Jokxer-Luanti-Overview) · [Recorrido visual y construcciones](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md)
+[Documentación pública de Luanti](https://github.com/jokxer8/Jokxer-Luanti-Overview) · [Recorrido visual y construcciones](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md) · [Plan Maestro y próximo hito](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/PLAN-MAESTRO.md)
 
 ### Sitio web y Jokxer Collaborators
 

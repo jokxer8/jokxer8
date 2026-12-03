@@ -10,7 +10,7 @@
 ![Formación: PUCMM](https://img.shields.io/badge/Formaci%C3%B3n-PUCMM-176754?style=for-the-badge)
 ![Evidencia: Proyectos documentados](https://img.shields.io/badge/Evidencia-Proyectos%20documentados-3A4B63?style=for-the-badge)
 
-[🧪 Proyectos y evidencia](#proyectos-y-evidencia) · [🎓 Portafolio académico](#mi-recorrido-académico) · [🧰 HomeLab](#homelab-y-nas) · [📚 Portal académico](#portal-académico-de-la-dra-mu-kien-sang-ben) · [🏰 Castillo Jokxer](#castillo-jokxer) · [🌐 Sitio web](#sitio-web-y-jokxer-collaborators) · [💼 Experiencia](#experiencia) · [✉️ Contacto](#contacto)
+[🧪 Proyectos y evidencia](#proyectos-y-evidencia) · [Guías y tutoriales](#guías-y-tutoriales) · [🎓 Portafolio académico](#mi-recorrido-académico) · [🧰 HomeLab](#homelab-y-nas) · [📚 Portal académico](#portal-académico-de-la-dra-mu-kien-sang-ben) · [🏰 Castillo Jokxer](#castillo-jokxer) · [🌐 Sitio web](#sitio-web-y-jokxer-collaborators) · [💼 Experiencia](#experiencia) · [✉️ Contacto](#contacto)
 
 </div>
 
@@ -26,7 +26,7 @@ En este perfil comparto lo que voy construyendo durante mi formación: ejercicio
 |---|---|---|---|
 | 🏨 [Reservas de Hotel](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) | **Validado en pruebas** | [79 de 79 pruebas funcionales correctas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md) en la revisión documentada del 16 de octubre de 2026. | Probar concurrencia entre operadores y completar un recorrido visual. |
 | 🌐 [Cadena Hotelera · Redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes/proyecto-cadena-hotelera) | **Validado en simulación** | 5 de 5 escenarios conformes según el informe de clase; cuatro sedes y cinco routers. Caso en equipo con Gabriel Galasso. | [Abrir el informe, la matriz y el simulador](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes/proyecto-cadena-hotelera). |
-| 🧰 [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview#resultados-verificables) | **Nube operativa** · Control Center desplegado por HTTPS privado | Restauración aislada de Nextcloud y de una web de muestra; [interfaz navegable y consultas privadas de telemetría e histórico comprobadas](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md#vista-del-aplicativo). | Probar acceso desde otra red, recuperación tras arranque y [el ciclo programado de respaldos](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md#qué-falta-validar). |
+| 🧰 [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview#resultados-verificables) | **Nube operativa** · Control Center desplegado por HTTPS privado | Restauración aislada de Nextcloud y de una web de muestra; [interfaz navegable y consultas privadas de telemetría e histórico comprobadas](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md#vista-del-aplicativo). | [Acceso privado desde otra red ya verificado](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-12-01.md); faltan el reinicio completo, la restauración funcional de la copia más nueva y [el ciclo programado de respaldos](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md#qué-falta-validar). |
 | 📚 [Portal de la Dra. Mu-kien Sang Ben](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview) | **Portada provisional publicada** | Primer sitio de terceros alojado en HomeLab; HTTPS validado. | Desarrollar y revisar trayectoria, biblioteca, proyectos, equipo y contacto. |
 | 🏰 [Castillo Jokxer · Luanti](https://github.com/jokxer8/Jokxer-Luanti-Overview) | **Implementado** · construcciones documentadas | [Cuatro capturas del mundo y dos planos conceptuales](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md): recinto, biblioteca, almacén y sala de trofeos. | Proyecto pausado. Al retomarlo, probar el primer recorrido con NPC y misión. |
 | 👥 [Jokxer Collaborators](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/jokxer-collaborators/MILESTONES.md#validación-operativa-observada) | **Implementado** · módulo privado | 3 de 5 flujos con evidencia en una cuenta de prueba: invitar, activar y entrar al panel; evidencia del 25 de noviembre, sin cambios en la revisión del 28. | Validar recuperación por correo y suspensión efectiva. |
@@ -39,15 +39,25 @@ Para conocer el trabajo detrás de cada resultado: [mapa académico](https://git
 
 | Si buscas… | Empieza por… |
 |---|---|
-| 🎓 Aprender | [Ruta académica 00–15](https://github.com/jokxer8/soluciones-programacion-academica): 11 de 16 materias documentadas. |
-| 📘 Practicar sin terminal | [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples): guías visuales en español. Empieza por [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github). La ruta sigue desde el primer repositorio hasta Projects y Releases. |
+| 🎓 Aprender | [Ruta académica 00–15](https://github.com/jokxer8/soluciones-programacion-academica): 12 de 16 materias documentadas. |
+| 📘 Practicar con una guía | [Guías y tutoriales](#guías-y-tutoriales): ejercicios ilustrados de GitHub, Linux y PS Vita para empezar sin experiencia previa. |
 | 🧰 Explorar proyectos técnicos | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview) y [proyectos de software](#proyectos-que-puedes-explorar), con avances y pruebas. |
 | 🏰 Explorar el Castillo | [Recorrido visual](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md) y [guías para jugar o montar un servidor propio](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/README.md). |
 | 💼 Evaluar mi trabajo profesional | [Experiencia](#experiencia), [portafolio web](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) y [LinkedIn](https://www.linkedin.com/in/jokxer/). |
 
+## Guías y tutoriales
+
+Cada vez disfruto más escribir guías y tutoriales. Aprender a resolver algo es una parte; explicar cómo lo hice, qué tomar en cuenta y cómo comprobar el resultado me permite compartir ese conocimiento. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) publico tres rutas en español:
+
+- **[GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github):** del primer README a revisar cambios, comparar entregas y preparar reportes.
+- **[Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux):** de entender qué es una distribución a observar procesos y servicios en un laboratorio sin tocar el equipo principal.
+- **[PS Vita y SD2Vita](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita):** documentar una migración de almacenamiento y resolver problemas sin poner en riesgo la tarjeta original.
+
+El [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md) explica qué sabe el lector al entrar, qué practica y cómo decide si está listo para avanzar.
+
 ## Mi recorrido académico
 
-El [portafolio](https://github.com/jokxer8/soluciones-programacion-academica) reúne **11 de 16 materias documentadas**, dentro de un índice académico numerado del 00 al 15. En el README principal, estas materias aparecen como **Completado** dentro del alcance publicado; las materias aún sin contenido se marcan como **Pendiente**. Estos estados describen la documentación disponible y no representan calificaciones institucionales. En [Fundamentos de Redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes) puedes abrir las entregas, el material de estudio y siete simuladores.
+El [portafolio](https://github.com/jokxer8/soluciones-programacion-academica) reúne **12 de 16 materias documentadas**, dentro de un índice académico numerado del 00 al 15. En el README principal, estas materias aparecen como **Completado** dentro del alcance publicado; las materias aún sin contenido se marcan como **Pendiente**. Estos estados describen la documentación disponible y no representan calificaciones institucionales. En [Fundamentos de Redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes) puedes abrir las entregas, el material de estudio y siete simuladores.
 
 | Materia | Qué trabajé | Estado |
 |---|---|---|
@@ -60,6 +70,7 @@ El [portafolio](https://github.com/jokxer8/soluciones-programacion-academica) re
 | [06 · Bases de Datos](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos) | Modelado, normalización, consultas SQL y un proyecto de reservas de hotel. | Completado |
 | [07 · Fundamentos de Redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes) | 15 fichas, entregas de clase, 7 simuladores y el proyecto multisede [Cadena Hotelera](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes/proyecto-cadena-hotelera). | Completado |
 | [08 · Sistemas Operativos](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/08-sistemas-operativos) | Material de estudio, tareas, proyectos colaborativos y competencias documentadas sobre sistemas, virtualización, Shell y administración de servidores. | Completado |
+| [09 · Inteligencia de Negocios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios) | Nueve fichas sobre preparación de datos, modelo estrella y Power BI; incluye el proyecto de Streaming y casos como RegaloMundo. | Completado |
 | [10 · Introducción a la Ingeniería de Software](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/10-introduccion-a-la-ingenieria-de-software) | Fundamentos, requisitos, modelado, prácticas de planificación SIGERH y KHuman, material de apoyo y simulador de repaso. | Completado |
 | [15 · Programación Funcional-SML](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/15-programacion-funcional-sml) | Programación funcional, cálculo lambda, inferencia de tipos, módulos y secuencias. | Completado |
 
