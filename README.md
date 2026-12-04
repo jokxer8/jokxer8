@@ -4,7 +4,7 @@
 
 ### Desarrollo de software · Datos · Coordinación de proyectos tecnológicos
 
-[Proyectos y evidencia](#proyectos-y-evidencia) · [Guías visuales](#guías-visuales-en-palabras-simples) · [Experiencia](#experiencia) · [Perfil detallado](PERFIL-PROFESIONAL.md) · [Contacto](#contacto)
+[Proyectos y evidencia](#proyectos-y-evidencia) · [Guías visuales](#guías-visuales-en-palabras-simples) · [Experiencia](#experiencia) · [Perfil detallado](PERFIL-PROFESIONAL.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Contacto](#contacto)
 
 </div>
 
