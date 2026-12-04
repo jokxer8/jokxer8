@@ -16,7 +16,7 @@ Combino **desarrollo de software, análisis de datos y coordinación de proyecto
 - **Infraestructura:** Linux, Docker y Nextcloud para desplegar servicios y probar que se pueden recuperar desde una copia.
 - **Coordinación:** seguimiento de entregas, documentación de procesos y validación de necesidades con equipos técnicos.
 
-Cada vez me apasiona más escribir **guías y tutoriales**. Es otra forma de compartir lo que aprendo: explicar por dónde empezar, qué hacer y cómo comprobar si funcionó. Ese trabajo vive en [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples).
+Me apasiona cada vez más escribir **guías y tutoriales**. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) explico cómo dar el primer paso y cómo comprobar que funcionó, sin dar por hecho que el lector ya conoce el tema.
 
 ## Proyectos y evidencia
 
@@ -75,7 +75,7 @@ En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simple
 
 Sobre Debian, separé el acceso privado a Nextcloud del alojamiento público de sitios. Una restauración aislada de Nextcloud escaneó **142 archivos en 24 carpetas sin errores** y permitió comprobar la lectura y escritura con un archivo de prueba. La recuperación desde un equipo vacío sigue pendiente.
 
-Desarrollé **Jokxer NAS Control Center** para saber qué funciona, qué requiere atención y cuándo se midió. El panel privado reúne diagnóstico de discos, energía, servicios, alertas y respaldos de solo lectura. Verifiqué un reinicio controlado de Debian y el apagado preventivo tras un corte. La recepción de respaldos por LAN volvió a funcionar; quedan pendientes el acceso remoto de Windows, la recepción por horario y la restauración de las copias recientes. [Avances, evidencias y límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-12-03.md).
+Desarrollé **Jokxer NAS Control Center** para consultar discos, energía, servicios y respaldos sin cambiar la configuración desde el panel. Tras recuperar el acceso local, comprobé que la interfaz privada respondía por HTTPS. El último cambio de respaldos se detuvo antes de tocar los originales: todavía falta completar el despliegue y comprobar un ciclo por horario y su restauración. [Pruebas y pendientes del NAS](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-12-04.md).
 
 [Arquitectura](https://github.com/jokxer8/Jokxer-HomeLab-Overview) · [Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md) · [Plan maestro](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/PLAN-MAESTRO.md) · [Evidencia de respaldo](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md) · [Guía sencilla](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/EN-PALABRAS-SIMPLES.md) · [Validaciones pendientes](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md#qué-falta-validar)
 
