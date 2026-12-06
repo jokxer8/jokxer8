@@ -31,7 +31,7 @@ Cada caso responde una pregunta distinta: si una regla de software funciona, si 
 | Proyecto | Qué hice y qué se comprobó |
 |---|---|
 | 🏨 [Reservas de Hotel](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) | Desarrollé un sistema de reservas y validé su funcionamiento en laboratorio: [79 de 79 pruebas funcionales](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md) correctas en la revisión documentada. No equivale a un despliegue real. |
-| 🧰 [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview#resultados-verificables) | Desplegué una nube privada y un panel de diagnóstico para 21 servicios. Probé la recuperación aislada de Control Center, Hosting y Nextcloud: **27/27 comprobaciones integradas**. [Resultados y límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/recuperacion-nas-2026-12-05.md). |
+| 🧰 [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview#resultados-verificables) | Desplegué una nube privada y un panel de diagnóstico con **29 servicios monitorizados** en el último corte. Probé la recuperación aislada de Control Center, Hosting y Nextcloud: **27/27 comprobaciones integradas**. [Resultados y límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/recuperacion-nas-2026-12-05.md). |
 | 📚 [Portal de la Dra. Mu-kien Sang Ben](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview) | Desplegué la primera portada de terceros en HomeLab y comprobé el acceso por HTTPS. El portal completo sigue en desarrollo. |
 
 [Ver más casos, aportes y límites de las pruebas](PERFIL-PROFESIONAL.md#proyectos-y-evidencia).
