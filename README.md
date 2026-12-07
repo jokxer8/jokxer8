@@ -79,7 +79,7 @@ Mi [portafolio académico](https://github.com/jokxer8/soluciones-programacion-ac
 
 Sobre Debian, separé el acceso privado a Nextcloud del alojamiento público de sitios. Una restauración aislada de Nextcloud escaneó **142 archivos en 24 carpetas sin errores** y permitió comprobar la lectura y escritura con un archivo de prueba. La recuperación desde un equipo vacío sigue pendiente.
 
-Desarrollé **Jokxer NAS Control Center** para consultar discos, energía, servicios y respaldos sin cambiar la configuración desde el panel. Tras recuperar el acceso local, comprobé que la interfaz privada respondía por HTTPS. El Plan de Recuperación lleva 15 de 16 fases cerradas. También puse en marcha [Jokxer File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/jokxer-file-transfer.md), una biblioteca única con administración privada; el portal HTTPS ya cargó desde Internet y falta probar la descarga externa.
+Desarrollé **Jokxer NAS Control Center** para consultar discos, energía, servicios y respaldos sin cambiar la configuración desde el panel. Tras recuperar el acceso local, comprobé que la interfaz privada respondía por HTTPS. El Plan de Recuperación lleva 15 de 16 fases cerradas. También puse en marcha [Jokxer File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/jokxer-file-transfer.md), una biblioteca única con administración privada; la descarga externa autenticada de un archivo de prueba de 512 MiB ya se verificó. El enlace sin sesión quedó comprobado hasta el inicio de la descarga.
 
 [Arquitectura](https://github.com/jokxer8/Jokxer-HomeLab-Overview) · [Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md) · [Plan maestro](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/PLAN-MAESTRO.md) · [Evidencia de respaldo](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md) · [Guía sencilla](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/EN-PALABRAS-SIMPLES.md) · [Validaciones pendientes](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md#qué-falta-validar)
 
@@ -102,6 +102,10 @@ Proyecto en **Luanti** que combina construcción y documentación de un mundo ju
 También creé **Jokxer Collaborators**, un espacio privado por invitación que separa el acceso de colaboradores del contenido público. Así, quien visita el portafolio puede explorarlo sin cuenta, mientras que las personas invitadas tienen su propio panel.
 
 [Explorar Jokxer.dev](https://jokxer.dev/) · [Ver el diseño y los avances del proyecto](https://github.com/jokxer8/Jokxer-Portfolio-Showcase)
+
+### Tres aplicaciones, tres identidades
+
+La J une los proyectos; el icono cambia según su función: ámbar para [Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md), dorado con servidores para [NAS Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) y esmeralda con carpeta para [File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/jokxer-file-transfer.md). Cada reseña explica de qué partí, qué personalicé y qué pruebas respaldan el avance.
 
 ## Contacto
 
