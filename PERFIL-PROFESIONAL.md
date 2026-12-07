@@ -40,17 +40,19 @@ Para conocer el trabajo detrás de cada resultado: [mapa académico](https://git
 | Si buscas… | Empieza por… |
 |---|---|
 | 🎓 Aprender | [Ruta académica 00–15](https://github.com/jokxer8/soluciones-programacion-academica): 12 de 16 materias documentadas. |
-| 📘 Practicar con una guía | [Guías y tutoriales](#guías-y-tutoriales): ejercicios ilustrados de GitHub, Linux y PS Vita para empezar sin experiencia previa. |
+| 📘 Practicar con una guía | [Guías y tutoriales](#guías-y-tutoriales): ejercicios ilustrados de Git, GitHub, Linux, Bash y PS Vita para empezar sin experiencia previa. |
 | 🧰 Explorar proyectos técnicos | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview) y [proyectos de software](#proyectos-que-puedes-explorar), con avances y pruebas. |
 | 🏰 Explorar el Castillo | [Recorrido visual](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md) y [guías para jugar o montar un servidor propio](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/README.md). |
 | 💼 Evaluar mi trabajo profesional | [Experiencia](#experiencia), [portafolio web](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) y [LinkedIn](https://www.linkedin.com/in/jokxer/). |
 
 ## Guías y tutoriales
 
-Cada vez disfruto más escribir guías y tutoriales. Aprender a resolver algo es una parte; explicar cómo lo hice, qué tomar en cuenta y cómo comprobar el resultado me permite compartir ese conocimiento. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) publico tres rutas en español:
+Cada vez disfruto más escribir guías y tutoriales. Aprender a resolver algo es una parte; explicar cómo lo hice, qué tomar en cuenta y cómo comprobar el resultado me permite compartir ese conocimiento. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) publico cinco rutas en español:
 
+- **[Git desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/git):** guarda el primer cambio, compara el historial, conecta un remoto privado y revisa lo que vas a incorporar.
 - **[GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github):** del primer README a revisar cambios, comparar entregas y preparar reportes.
-- **[Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux):** de entender qué es una distribución a observar procesos y servicios en un laboratorio sin tocar el equipo principal.
+- **[Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux):** de entender qué es una distribución a comprobar servicios y recuperar un archivo en una máquina virtual, sin tocar el equipo principal.
+- **[Bash desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bash):** pasa de tu primer comando a recorrer listas y reutilizar comprobaciones con funciones.
 - **[PlayStation Vita de cero a multiconsola](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita):** 26 capítulos sobre identificación del equipo, migración SD2Vita, diagnóstico de emuladores y verificación de respaldos. La experiencia práctica y los pasos pendientes se señalan por separado.
 
 El [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md) explica qué sabe el lector al entrar, qué practica y cómo decide si está listo para avanzar.
