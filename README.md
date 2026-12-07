@@ -97,7 +97,11 @@ Proyecto en **Luanti** que combina construcción y documentación de un mundo ju
 
 ### Sitio web y Jokxer Collaborators
 
-En [Jokxer.dev](https://jokxer.dev/) reúno mis proyectos y experiencia profesional. El sitio incluye un espacio privado de colaboración por invitación. [Ver el caso técnico y el alcance de las pruebas](https://github.com/jokxer8/Jokxer-Portfolio-Showcase).
+**[Jokxer.dev](https://jokxer.dev/)** es mi portafolio y el lugar donde conecto lo que hago en software, datos y coordinación de proyectos con mis intereses en el fútbol y los videojuegos. En la sección profesional puedes explorar mis proyectos y conocer mi aporte en cada uno; en la parte Gamer documento mis partidas y lo que voy descubriendo al jugarlas.
+
+También creé **Jokxer Collaborators**, un espacio privado por invitación que separa el acceso de colaboradores del contenido público. Así, quien visita el portafolio puede explorarlo sin cuenta, mientras que las personas invitadas tienen su propio panel.
+
+[Explorar Jokxer.dev](https://jokxer.dev/) · [Ver el diseño y los avances del proyecto](https://github.com/jokxer8/Jokxer-Portfolio-Showcase)
 
 ## Contacto
 
