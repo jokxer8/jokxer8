@@ -124,6 +124,8 @@ Diseñé y construí un castillo costero para un mundo cooperativo de superviven
 
 ## Sitio web y Jokxer Collaborators
 
+[Reseña visual de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md) · [Identidad del Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) · [Diseño por rol en File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/jokxer-file-transfer.md)
+
 Mi sitio [jokxer.dev](https://jokxer.dev/) está publicado y sigue en desarrollo. Reúne las secciones Personal, Profesional, Gamer, Fútbol y Contacto. El código permanece en un repositorio privado. En el [Portfolio Showcase](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) explico el diseño del sitio y los hitos de Collaborators.
 
 Dentro del sitio desarrollo **Jokxer Collaborators**, un módulo privado de cuentas y paneles por invitación, que servirá de base para los portafolios de colaboradores. La Fase 2 implementó autenticación, invitaciones de un solo uso, paneles privados, administración de cuentas y auditoría; el administrador conserva el control de las altas y de la aprobación futura de contenido. No hay autorregistro ni publicación pública de perfiles por ahora.
