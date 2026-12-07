@@ -69,7 +69,11 @@ En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simple
 
 ### Mi recorrido académico
 
-[Portafolio didáctico](https://github.com/jokxer8/soluciones-programacion-academica): **12 de 16 materias documentadas**, con entregas, explicaciones y evidencias. En [Inteligencia de Negocios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios) explico cómo preparé datos, diseñé un modelo estrella y construí indicadores en Power BI. El [caso RegaloMundo](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/06-regalomundo) enlaza el informe, el modelo y el tablero exportado. [Plan Maestro: alcance y próximos hitos](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/PLAN-MAESTRO.md).
+Mi [portafolio académico](https://github.com/jokxer8/soluciones-programacion-academica) reúne **12 materias documentadas**, con ejercicios, proyectos y evidencias. El mapa muestra cómo se conectan, no en qué orden tienes que cursarlas.
+
+[![Doce materias conectadas en tres rutas: algoritmos y abstracción, software y datos, y sistemas y redes.](https://raw.githubusercontent.com/jokxer8/soluciones-programacion-academica/main/assets/diagramas/mapa-conexiones-materias.svg)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/MAPA-DE-MATERIAS.md)
+
+[Explorar las 12 materias y sus conexiones](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/MAPA-DE-MATERIAS.md) · [Ver un ejemplo en Power BI](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/06-regalomundo)
 
 ### HomeLab y NAS
 
@@ -93,11 +97,7 @@ Proyecto en **Luanti** que combina construcción y documentación de un mundo ju
 
 ### Sitio web y Jokxer Collaborators
 
-[![Jokxer.dev: portafolio público y panel por invitación, 3 de 5 flujos con evidencia.](./assets/jokxer-web-tarjeta.svg)](https://github.com/jokxer8/Jokxer-Portfolio-Showcase#mapa-de-la-web)
-
-Mi sitio reúne proyectos y experiencia profesional. En el módulo privado de colaboradores verifiqué **3 de 5 flujos** con una cuenta de prueba: invitación, activación y acceso al panel. La revisión de Fase 2 añadió búsqueda, filtro de auditoría y confirmaciones al panel. Recuperación y suspensión siguen pendientes de validación.
-
-[Sitio profesional](https://jokxer.dev/) · [Vitrina y alcance de las pruebas](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) · [Plan Maestro](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/PLAN-MAESTRO.md)
+En [Jokxer.dev](https://jokxer.dev/) reúno mis proyectos y experiencia profesional. El sitio incluye un espacio privado de colaboración por invitación. [Ver el caso técnico y el alcance de las pruebas](https://github.com/jokxer8/Jokxer-Portfolio-Showcase).
 
 ## Contacto
 
