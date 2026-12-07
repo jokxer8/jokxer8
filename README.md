@@ -105,7 +105,7 @@ También creé **Jokxer Collaborators**, un espacio privado por invitación que 
 
 ### Tres aplicaciones, tres identidades
 
-La J une los proyectos; el icono cambia según su función: ámbar para [Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md), dorado con servidores para [NAS Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) y esmeralda con carpeta para [File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/jokxer-file-transfer.md). Cada reseña explica de qué partí, qué personalicé y qué pruebas respaldan el avance.
+La J une los proyectos; el icono cambia según su función: ámbar para [Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md), dorado con servidores para [NAS Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) y una J con carpeta y flechas para [File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/jokxer-file-transfer.md). Cada reseña explica de qué partí, qué personalicé y qué pruebas respaldan el avance. [Ver los tres diseños originales](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/tres-identidades-jokxer.md).
 
 ## Contacto
 
