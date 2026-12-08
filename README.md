@@ -55,7 +55,7 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **82 capítulos en cinco series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
+En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **90 capítulos en cinco series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
 
 | Serie | Qué puedes aprender | Publicados |
 |---|---|---:|
