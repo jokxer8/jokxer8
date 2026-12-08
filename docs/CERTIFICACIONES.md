@@ -1,6 +1,6 @@
 # Formación y credenciales · Kelvin César Del Castillo Torres
 
-[Inicio](README.md) · [Perfil detallado](PERFIL-PROFESIONAL.md)
+[Inicio](../README.md) · [Perfil detallado](PERFIL-PROFESIONAL.md)
 
 ## CCNA: Introduction to Networks
 

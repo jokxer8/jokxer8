@@ -1,13 +1,13 @@
 # Plan Maestro · Portafolio Jokxer
 
-[Perfil](README.md) · [Perfil profesional detallado](PERFIL-PROFESIONAL.md) · [Certificaciones](CERTIFICACIONES.md)
+[Perfil](README.md) · [Perfil profesional detallado](docs/PERFIL-PROFESIONAL.md) · [Certificaciones](docs/CERTIFICACIONES.md)
 
 El perfil es la puerta de entrada; los detalles viven con cada proyecto. Esta página dice qué se puede comprobar y qué evidencia cambiaría el estado.
 
 | Recorrido | Evidencia disponible | Siguiente condición de cierre |
 |---|---|---|
 | Software y datos | [Portafolio académico](https://github.com/jokxer8/soluciones-programacion-academica): 12 de 16 materias documentadas y pruebas de laboratorio de Reservas de Hotel. | Publicar nuevas materias solo con material revisado. |
-| Infraestructura | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-12-03.md): reinicio probado, apagado preventivo y respaldos cotejados. | Recuperar acceso remoto de Windows y probar una generación reciente en aislamiento. |
+| Infraestructura | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md): reinicio probado, apagado preventivo y respaldos cotejados. | Recuperar acceso remoto de Windows y probar una generación reciente en aislamiento. |
 | Sitio y Collaborators | [Vitrina pública](https://github.com/jokxer8/Jokxer-Portfolio-Showcase): sitio publicado; 3 de 5 flujos del módulo privado con evidencia. | Comprobar recuperación y suspensión antes de ampliar acceso. |
 | Portal académico | [Portada provisional y propuesta](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview). | Aprobar fichas, permisos y navegación; no presentar la biblioteca como disponible. |
 | Castillo Jokxer | [Luanti](https://github.com/jokxer8/Jokxer-Luanti-Overview): capturas, planos y guía para un mundo propio. | Al retomar, comprobar la restauración en una copia. |
