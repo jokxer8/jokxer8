@@ -83,6 +83,8 @@ Desarrollé **Jokxer NAS Control Center** para consultar discos, energía, servi
 
 [Arquitectura](https://github.com/jokxer8/Jokxer-HomeLab-Overview) · [Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/control-center.md) · [Plan maestro](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/PLAN-MAESTRO.md) · [Evidencia de respaldo](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md) · [Guía sencilla](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/EN-PALABRAS-SIMPLES.md) · [Validaciones pendientes](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/resultados-de-respaldo.md#qué-falta-validar)
 
+El siguiente paso del Control Center es reunir estado y alertas de servicios independientes, sin convertirlo en un panel de administración para todos. [Ver el nuevo enfoque y el mapa de servicios](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/enfoque-control-center.md).
+
 ### Portal académico de la Dra. Mu-kien Sang Ben
 
 El proyecto reúne trayectoria, bibliografía, investigación y créditos del equipo. La **portada provisional** es el primer entregable; el plan separa el catálogo bibliográfico de los archivos cuya lectura necesita autorización.
