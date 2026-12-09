@@ -55,14 +55,14 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **90 capítulos en cinco series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
+En [**En palabras simples**](https://github.com/jokxer8/guias-en-palabras-simples) convierto experiencias de proyectos reales en prácticas para quien empieza desde cero. Hay **98 capítulos en cinco series**. Cada tema responde **¿Por qué?, ¿Para qué?, ¿Cómo? y ¿Cuándo usarlo?**, con ilustraciones, un ejercicio y una forma de comprobar el resultado.
 
 | Serie | Qué puedes aprender | Publicados |
 |---|---|---:|
-| [Git desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/git) | Guarda y recupera cambios, conecta un repositorio privado y revisa qué llegó antes de integrarlo. | 8 capítulos |
-| [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) | Organiza una entrega, revisa una línea y comprueba automáticamente que el archivo de ejemplo esté disponible. | 24 capítulos |
-| [Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux) | Prepara una máquina virtual, comprueba un servicio y ensaya el respaldo y la recuperación de un archivo. | 16 capítulos |
-| [Bash desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bash) | Escribe guiones que toman decisiones, recorren nombres con espacios y reutilizan comprobaciones. | 8 capítulos |
+| [Git desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/git) | Guarda y recupera cambios, conecta un repositorio privado y revisa qué llegó antes de integrarlo. | 12 capítulos |
+| [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) | Organiza una entrega, revisa una línea y comprueba automáticamente que el archivo de ejemplo esté disponible. | 28 capítulos |
+| [Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux) | Prepara una máquina virtual, comprueba un servicio y ensaya el respaldo y la recuperación de un archivo. | 20 capítulos |
+| [Bash desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bash) | Escribe guiones que toman decisiones, recorren nombres con espacios y reutilizan comprobaciones. | 12 capítulos |
 | [PlayStation Vita de cero a multiconsola](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita) | Identifica tu consola, migra la microSD, prueba emuladores, organiza tu biblioteca y prepara un respaldo verificable. | 26 capítulos |
 
 [Catálogo completo](https://github.com/jokxer8/guias-en-palabras-simples#catálogo-de-guías) · [Plan Maestro de la colección](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md)
