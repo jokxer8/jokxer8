@@ -49,13 +49,12 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-Escribo [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para quien quiere aprender tecnología sin conocimientos previos. **Git, GitHub, Linux y Bash ya están publicadas hasta su práctica final.** La colección tiene **102 capítulos en cinco guías**, incluida PlayStation Vita.
+Escribo [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para quien quiere aprender tecnología desde cero. La colección tiene **110 capítulos en nueve guías**. Cada tema empieza con una explicación corta, sigue con un ejemplo y termina con una manera de comprobar el resultado.
 
-- **[Git desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/git):** Aprende a guardar cambios en tus archivos y a volver a una versión anterior.
-- **[GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github):** Comparte un proyecto y revisa cambios con otras personas desde el navegador.
-- **[Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux):** Conoce Linux y practica cómo usar archivos, revisar servicios y recuperar una copia.
-- **[Bash desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bash):** Escribe instrucciones que hagan por ti tareas repetitivas.
-- **[PlayStation Vita](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita):** aprende a organizar tu consola y respaldar tus partidas. Es un recorrido aparte.
+- **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# ya tienen sus dos primeros capítulos. Puedes empezar en papel o escribir tu primer programa.
+- **[Control de versiones](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/control-de-versiones):** Git y GitHub están completos, desde guardar tu primer cambio hasta compartir y revisar un proyecto.
+- **[Sistemas operativos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/sistemas-operativos):** Linux y Bash están completos, con prácticas para usar el sistema y automatizar tareas.
+- **[Videojuegos y consolas](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/videojuegos-y-consolas):** PlayStation Vita tiene su propio recorrido para organizar la consola y proteger las partidas.
 
 [Elige tu guía](https://github.com/jokxer8/guias-en-palabras-simples#elige-tu-guía) · [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md)
 
