@@ -49,9 +49,9 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-Escribo [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para quien quiere aprender tecnología desde cero. La colección tiene **110 capítulos en nueve guías**. Cada tema empieza con una explicación corta, sigue con un ejemplo y termina con una manera de comprobar el resultado.
+Escribo [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para quien quiere aprender tecnología desde cero. La colección tiene **118 capítulos en nueve guías**. Cada tema empieza con una explicación corta, sigue con un ejemplo y termina con una manera de comprobar el resultado.
 
-- **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# ya tienen sus dos primeros capítulos. Puedes empezar en papel o escribir tu primer programa.
+- **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# tienen cuatro capítulos cada una. Ya puedes practicar decisiones y repeticiones, en papel o con código.
 - **[Control de versiones](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/control-de-versiones):** Git y GitHub están completos, desde guardar tu primer cambio hasta compartir y revisar un proyecto.
 - **[Sistemas operativos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/sistemas-operativos):** Linux y Bash están completos, con prácticas para usar el sistema y automatizar tareas.
 - **[Videojuegos y consolas](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/videojuegos-y-consolas):** PlayStation Vita tiene su propio recorrido para organizar la consola y proteger las partidas.
