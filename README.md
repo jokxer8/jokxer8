@@ -104,7 +104,9 @@ También creé **Jokxer Collaborators**, un espacio privado por invitación que 
 
 <a name="cinco-aplicaciones-cinco-identidades"></a>
 
-### Seis aplicaciones, seis identidades
+<a name="seis-aplicaciones-seis-identidades"></a>
+
+### Siete aplicaciones, siete identidades
 
 | Jokxer.dev | NAS Control Center | Jokxer File Transfer |
 | :---: | :---: | :---: |
@@ -116,7 +118,12 @@ También creé **Jokxer Collaborators**, un espacio privado por invitación que 
 | [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/cloud/favicon.png" width="56" alt="Favicon de Jokxer Cloud">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-cloud) | [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/database-center/logo-compacto.svg" width="56" alt="Símbolo carmesí de Database Center">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-database-center) | [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/dns-shield/favicon.svg" width="56" alt="J dorada dentro de un escudo sobre negro">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-dns-shield) |
 | [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/cloud/pantalla-acceso.webp" width="225" alt="Pantalla de acceso de Jokxer Cloud">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-cloud) | [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/database-center/pantalla-acceso.webp" width="225" alt="Pantalla de acceso de Database Center">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-database-center) | [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/dns-shield/pantalla-acceso.png" width="225" alt="Pantalla de acceso privado de Jokxer DNS Shield con el formulario vacío">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-dns-shield) |
 
-[Ver la galería completa: favicons, logotipos y capturas de las seis aplicaciones](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md).
+| Jokxer Media Center |
+| :---: |
+| [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/media-center/favicon.png" width="56" alt="J azul y triángulo rojo de reproducción">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-media-center) |
+| [<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-HomeLab-Overview/main/assets/identidad/media-center/pantalla-acceso.webp" width="225" alt="Acceso de Jokxer Media Center con un fondo de cine">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md#jokxer-media-center) |
+
+[Ver la galería completa: favicons, logotipos y capturas de las siete aplicaciones](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md).
 
 ## Contacto
 
