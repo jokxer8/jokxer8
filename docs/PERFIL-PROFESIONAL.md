@@ -40,22 +40,23 @@ Para conocer el trabajo detrás de cada resultado: [mapa académico](https://git
 | Si buscas… | Empieza por… |
 |---|---|
 | 🎓 Aprender | [Ruta académica 00–15](https://github.com/jokxer8/soluciones-programacion-academica): 12 de 16 materias documentadas. |
-| 📘 Practicar con una guía | [Guías y tutoriales](#guías-y-tutoriales): ejercicios ilustrados de Git, GitHub, Linux, Bash y PS Vita para empezar sin experiencia previa. |
+| 📘 Practicar con una guía | [Guías y tutoriales](#guías-y-tutoriales): ejercicios ilustrados de programación, control de versiones, sistemas operativos, bases de datos, documentación y consolas. |
 | 🧰 Explorar proyectos técnicos | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview) y [proyectos de software](#proyectos-que-puedes-explorar), con avances y pruebas. |
 | 🏰 Explorar el Castillo | [Recorrido visual](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/castillo.md) y [guías para jugar o montar un servidor propio](https://github.com/jokxer8/Jokxer-Luanti-Overview/blob/main/docs/README.md). |
 | 💼 Evaluar mi trabajo profesional | [Experiencia](#experiencia), [portafolio web](https://github.com/jokxer8/Jokxer-Portfolio-Showcase) y [LinkedIn](https://www.linkedin.com/in/jokxer/). |
 
 ## Guías y tutoriales
 
-Cada vez disfruto más escribir guías y tutoriales. Aprender a resolver algo es una parte; explicar cómo lo hice, qué tomar en cuenta y cómo comprobar el resultado me permite compartir ese conocimiento. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) publico cinco rutas en español:
+Cada vez disfruto más escribir guías y tutoriales. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) comparto cómo dar el primer paso, practicar con un ejemplo y comprobar el resultado. El catálogo tiene **161 capítulos en 15 guías**, organizadas por tema:
 
-- **[Git desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/git):** guarda el primer cambio, compara el historial, conecta un remoto privado y revisa lo que vas a incorporar.
-- **[GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github):** del primer README a revisar cambios, comparar entregas y preparar reportes.
-- **[Linux de 0 a profesional](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/linux):** de entender qué es una distribución a comprobar servicios y recuperar un archivo en una máquina virtual, sin tocar el equipo principal.
-- **[Bash desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bash):** pasa de tu primer comando a recorrer listas y reutilizar comprobaciones con funciones.
-- **[PlayStation Vita de cero a multiconsola](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/ps-vita-sd2vita):** 26 capítulos sobre identificación del equipo, migración SD2Vita, diagnóstico de emuladores y verificación de respaldos. La experiencia práctica y los pasos pendientes se señalan por separado.
+- **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# completaron sus recorridos y cierran con prácticas fáciles, intermedias y avanzadas.
+- **[Control de versiones](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/control-de-versiones):** Git para guardar y comparar cambios; GitHub para compartirlos, revisarlos y preparar entregas.
+- **[Sistemas operativos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/sistemas-operativos):** Linux y Bash tienen recorridos completos. PowerShell comienza con un inventario de archivos por nombre y tamaño.
+- **[Bases de datos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bases-de-datos):** SQL enseña el lenguaje; MySQL, PostgreSQL y SQL Server tienen guías propias con ejemplos distintos para cada motor.
+- **[Documentación técnica](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/documentacion-tecnica):** LaTeX empieza por el paso de un archivo de texto a un PDF.
+- **[Videojuegos y consolas](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/videojuegos-y-consolas/ps-vita-sd2vita):** PlayStation Vita tiene su propio recorrido, desde identificar el equipo hasta verificar copias de respaldo.
 
-El [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md) explica qué sabe el lector al entrar, qué practica y cómo decide si está listo para avanzar.
+El [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md) separa lo publicado, lo que viene después y las pruebas que siguen pendientes.
 
 ## Mi recorrido académico
 
