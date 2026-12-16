@@ -49,11 +49,13 @@ También apoyé la participación de **27 estudiantes** en el CodeJam de PUCMM S
 
 ### Guías visuales «En palabras simples»
 
-Escribo [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para quien quiere aprender tecnología desde cero. La colección tiene **134 capítulos en nueve guías**. Cada tema empieza con una explicación corta, sigue con un ejemplo y termina con una manera de comprobar el resultado.
+Escribo [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) para quien quiere aprender tecnología desde cero. La colección tiene **161 capítulos en 15 guías**. Cada tema empieza con una explicación corta, sigue con un ejemplo y termina con una manera de comprobar el resultado.
 
-- **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# tienen ocho capítulos cada una. Puedes practicar cómo ordenar y buscar datos, validar texto, representar tareas y consultar colecciones.
+- **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# cierran con prácticas en tres niveles. Puedes resolver un caso completo y comparar tu solución con pistas y comprobaciones.
 - **[Control de versiones](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/control-de-versiones):** Git y GitHub están completos, desde guardar tu primer cambio hasta compartir y revisar un proyecto.
-- **[Sistemas operativos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/sistemas-operativos):** Linux y Bash están completos, con prácticas para usar el sistema y automatizar tareas.
+- **[Sistemas operativos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/sistemas-operativos):** Linux y Bash están completos. PowerShell comienza con un inventario por nombre y tamaño.
+- **[Bases de datos](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/bases-de-datos):** SQL explica el lenguaje; MySQL, PostgreSQL y SQL Server tienen recorridos propios para sus herramientas.
+- **[Documentación técnica](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/documentacion-tecnica):** LaTeX empieza por una ficha en texto que se convierte en PDF.
 - **[Videojuegos y consolas](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/videojuegos-y-consolas):** PlayStation Vita tiene su propio recorrido para organizar la consola y proteger las partidas.
 
 [Elige tu guía](https://github.com/jokxer8/guias-en-palabras-simples#elige-tu-guía) · [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md)
