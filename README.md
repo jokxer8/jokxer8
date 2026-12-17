@@ -20,9 +20,9 @@ Desarrollo soluciones con **C# y SQL**, convierto datos en indicadores con **Pow
 
 ### 1. Reservas de Hotel · C# y SQL Server
 
-En este **proyecto grupal** trabajé en la integración de la aplicación de escritorio con la base de datos. Una regla clave: si dos reservas se solapan para la misma habitación, el sistema rechaza el cruce. La revisión documentó **79 de 79 pruebas funcionales correctas en laboratorio**, sin despliegue en producción.
+En este **proyecto grupal** desarrollé desde cero la aplicación de escritorio en C# y Windows Forms, diseñé la interfaz inicial e integré la base de datos SQL Server. Gabriel Galasso y Camila Vasquez trabajaron la base de datos; Gabriel añadió después los temas claro y oscuro y el logotipo. En equipo decidimos usar una vista SQL para los informes y reportes. La revisión documentó **79 de 79 pruebas funcionales correctas en laboratorio**, sin despliegue en producción.
 
-[Ver código](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Cómo ejecutar las pruebas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Resultados](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual)
+[Ver código](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Cómo ejecutar las pruebas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Resultados](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual) · [Aportes del equipo](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
 
 <a name="homelab-y-nas"></a>
 

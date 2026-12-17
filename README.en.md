@@ -14,9 +14,9 @@ I build software with **C# and SQL**, turn data into useful metrics with **Power
 
 ### Hotel Reservations · C# and SQL Server
 
-In this team project, I worked on integrating a desktop application with its database. One rule we tested: the system must reject overlapping reservations for the same room. The documented lab run passed **79 of 79 functional tests**. The application was not deployed to production.
+For this **team project**, I built the desktop application from scratch in C# and Windows Forms, designed the initial interface, and integrated the SQL Server database. Gabriel Galasso and Camila Vasquez worked on the database; Gabriel later added light and dark themes and the logo. As a team, we chose to use a SQL view for reporting. The documented lab run passed **79 of 79 functional tests**. The application was not deployed to production.
 
-[Source code](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [How to run the tests (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Test results](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual)
+[Source code](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [How to run the tests (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Test results](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual) · [Team contributions (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
 
 ### Jokxer NAS Control Center · React, TypeScript and Linux
 

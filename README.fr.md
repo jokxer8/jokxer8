@@ -14,9 +14,9 @@ Je développe des applications avec **C# et SQL**, j’analyse des données avec
 
 ### Réservations d’hôtel · C# et SQL Server
 
-Dans ce projet d’équipe, j’ai contribué à l’intégration de l’application de bureau avec sa base de données. Une règle importante a été testée : le système doit refuser deux réservations qui se chevauchent pour la même chambre. Le bilan documenté fait état de **79 tests fonctionnels réussis sur 79** en laboratoire. L’application n’a pas été mise en production.
+Dans ce **projet d’équipe**, j’ai développé l’application de bureau de zéro en C# avec Windows Forms, conçu l’interface initiale et intégré la base de données SQL Server. Gabriel Galasso et Camila Vasquez ont travaillé sur la base de données ; Gabriel a ensuite ajouté les thèmes clair et sombre et le logo. Ensemble, nous avons choisi d’utiliser une vue SQL pour les rapports. Le bilan documenté fait état de **79 tests fonctionnels réussis sur 79** en laboratoire. L’application n’a pas été mise en production.
 
-[Code source](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Exécuter les tests (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Résultats](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual)
+[Code source](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Exécuter les tests (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Résultats](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual) · [Contributions de l’équipe (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
 
 ### Jokxer NAS Control Center · React, TypeScript et Linux
 
