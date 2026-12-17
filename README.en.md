@@ -22,7 +22,7 @@ In this team project, I worked on integrating a desktop application with its dat
 
 I built a read-only dashboard that distinguishes a confirmed failure from a metric the system could not assess. The live dashboard connects to my private lab; the public documentation shows the interface and records what was verified in an isolated recovery test.
 
-[Interface screenshots](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Recovery test and scope (Spanish)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
+[Try the downloadable demo (Spanish)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Interface screenshots](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Recovery test and scope (Spanish)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
 ### NovaRetail · Power BI
 

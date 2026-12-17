@@ -30,7 +30,7 @@ En este **proyecto grupal** trabajé en la integración de la aplicación de esc
 
 Construí un panel de solo lectura para distinguir una falla confirmada de una métrica que todavía no pudo evaluarse. Se conecta a mi laboratorio privado; abajo puedes ver la interfaz y cómo se verificó la recuperación aislada.
 
-[Ver la interfaz](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Cómo está construido](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#nuevo-enfoque-de-arquitectura) · [Pruebas de recuperación y sus límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
+[Probar la demo descargable](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Ver la interfaz](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Cómo está construido](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#nuevo-enfoque-de-arquitectura) · [Pruebas de recuperación y sus límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
 ### 3. NovaRetail · Power BI
 
