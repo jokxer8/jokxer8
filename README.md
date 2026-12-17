@@ -36,7 +36,7 @@ Construí un panel de solo lectura para distinguir una falla confirmada de una m
 
 En esta **práctica individual** usé datos de ejemplo para comparar ventas, utilidad y unidades. El tablero permite investigar si lo que más vende también deja más utilidad, sin confundir las dos métricas.
 
-[Ver el informe](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Revisar el modelo y las medidas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Ver el informe](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproducir la muestra con datos ficticios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Revisar el modelo y las medidas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
 
 ## Experiencia
 

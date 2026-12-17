@@ -28,7 +28,7 @@ J’ai créé un tableau de bord en lecture seule qui distingue une panne confir
 
 Dans ce projet individuel, j’ai utilisé des données d’exemple pour comparer le chiffre d’affaires, le bénéfice et les quantités vendues. Le tableau de bord aide à répondre à une question précise : la catégorie qui réalise le plus de ventes est-elle aussi celle qui génère le plus de bénéfices ?
 
-[Rapport (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Modèle de données et mesures](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Rapport (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproduire l’exemple (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Modèle de données et mesures](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
 
 ## Expérience et formation
 
