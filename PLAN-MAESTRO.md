@@ -20,4 +20,12 @@ El perfil es la puerta de entrada; los detalles viven con cada proyecto. Esta p�
 3. Comprueba los enlaces para su audiencia; no traslades datos operativos privados al perfil.
 4. No llames operativo a lo que solo está planeado ni conviertas el número de commits en una medida de impacto.
 
-**Siguiente corte:** priorizar una evidencia que otro lector pueda entender o reproducir y usar ese ejemplo para dar a conocer el trabajo.
+## Próximas evidencias para el portafolio
+
+| Proyecto | Entrega siguiente | Cómo se comprueba |
+|---|---|---|
+| Reservas de Hotel | Recorrido corto de una reserva y su conflicto, con datos de prueba. | Se acepta una reserva válida, se rechaza el solapamiento y se conserva la reserva original. Se mantienen los créditos del equipo. |
+| Control Center | Demo pública y separada del NAS, con datos ficticios y sin conexiones a servicios privados. | Se puede distinguir en pantalla «operativo», «falla» y «sin datos» y explicar la decisión que corresponde a cada estado. |
+| NovaRetail | Una visualización anotada y una medida reproducible con datos de ejemplo. | El lector puede recalcular la medida y distinguir ventas y utilidad con el mismo filtro. |
+
+Estas tres piezas están **pendientes**. La meta de 20 contribuciones diarias se mantiene como objetivo de trabajo: cuenta cambios con un propósito real y evita dividir artificialmente una misma entrega. Para destacar un proyecto, priorizo código que se pueda leer, una forma de probarlo y un resultado que se pueda comprobar.
