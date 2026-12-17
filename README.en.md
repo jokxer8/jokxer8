@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="assets/readme-banners/perfil.svg" alt="Kelvin César Del Castillo Torres" width="100%"></h1>
+<h1><img src="assets/readme-banners/perfil.en.svg" alt="Kelvin César Del Castillo Torres" width="100%"></h1>
 
 ### Software development · Data analytics · Infrastructure
 

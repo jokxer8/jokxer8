@@ -52,8 +52,8 @@ En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) e
 
 - **[Portafolio académico](https://github.com/jokxer8/soluciones-programacion-academica):** ejercicios individuales, trabajos en equipo y conexiones entre materias.
 - **[Jokxer.dev](https://jokxer.dev/):** el recorrido de mis proyectos y mi trabajo profesional.
-- **[Más casos y aportes](docs/PERFIL-PROFESIONAL.md#proyectos-y-evidencia):** portal de la Dra. Mu-Kien Sang Ben, Jokxer Collaborators, Luanti y otros proyectos.
-- <a name="siete-aplicaciones-siete-identidades"></a> **[Galería de las siete aplicaciones](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md):** identidades visuales y capturas.
+- <a name="portal-académico-de-la-dra-mu-kien-sang-ben"></a><a name="castillo-jokxer"></a><a name="sitio-web-y-jokxer-collaborators"></a> **[Más casos y aportes](docs/PERFIL-PROFESIONAL.md#proyectos-y-evidencia):** portal de la Dra. Mu-Kien Sang Ben, Jokxer Collaborators, Luanti y otros proyectos.
+- <a name="tres-aplicaciones-tres-identidades"></a><a name="cinco-aplicaciones-cinco-identidades"></a><a name="seis-aplicaciones-seis-identidades"></a><a name="siete-aplicaciones-siete-identidades"></a> **[Galería de las siete aplicaciones](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md):** identidades visuales y capturas.
 - **[Plan Maestro](PLAN-MAESTRO.md):** qué evidencia existe y qué falta comprobar.
 
 ## Contacto
