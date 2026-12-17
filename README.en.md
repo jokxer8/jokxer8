@@ -28,7 +28,7 @@ I built a read-only dashboard that distinguishes a confirmed failure from a metr
 
 In this individual project, I used sample data to compare sales, profit and units sold. The dashboard helps answer a practical question: does the category with the highest sales also generate the most profit?
 
-[Report (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Data model and measures](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Report (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproduce the sample (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Data model and measures](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
 
 ## Experience and education
 
