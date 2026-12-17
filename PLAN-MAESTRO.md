@@ -7,7 +7,7 @@ El perfil es la puerta de entrada; los detalles viven con cada proyecto. Esta p�
 | Recorrido | Evidencia disponible | Siguiente condición de cierre |
 |---|---|---|
 | Software y datos | [Portafolio académico](https://github.com/jokxer8/soluciones-programacion-academica): 12 de 16 materias documentadas y pruebas de laboratorio de Reservas de Hotel. | Publicar nuevas materias solo con material revisado. |
-| Infraestructura | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/infraestructura/jokxer-dns-shield.md): dos motores DNS, telemetría desde un panel propio y restauración aislada del primario. | Completar administración e integración; verificar acceso externo y mantener el cierre de recuperación por separado. |
+| Infraestructura | [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/infraestructura/jokxer-dns-shield.md): dos motores DNS, telemetría desde un panel propio y restauración aislada del primario. | Verificar acceso externo y recuperación por separado. El panel de DNS ya está integrado en modo de lectura. |
 | Sitio y Collaborators | [Vitrina pública](https://github.com/jokxer8/Jokxer-Portfolio-Showcase): sitio publicado; 3 de 5 flujos del módulo privado con evidencia. | Comprobar recuperación y suspensión antes de ampliar acceso. |
 | Portal académico | [Portada pública con dominio e identidad propios](https://mukiensang.com/). | Aprobar fichas, permisos y navegación; no presentar la biblioteca como disponible. |
 | Castillo Jokxer | [Luanti](https://github.com/jokxer8/Jokxer-Luanti-Overview): capturas, planos y guía para un mundo propio. | Al retomar, comprobar la restauración en una copia. |
@@ -19,6 +19,7 @@ El perfil es la puerta de entrada; los detalles viven con cada proyecto. Esta p�
 2. Ajusta la portada si cambió el estado, el alcance o la forma de llegar a la evidencia.
 3. Comprueba los enlaces para su audiencia; no traslades datos operativos privados al perfil.
 4. No llames operativo a lo que solo está planeado ni conviertas el número de commits en una medida de impacto.
+5. Si cambia un caso destacado, conserva la misma evidencia en español, inglés y francés. El detalle técnico se actualiza una sola vez en su repositorio.
 
 ## Próximas evidencias para el portafolio
 

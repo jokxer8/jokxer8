@@ -84,6 +84,8 @@ Las actividades publicadas incluyen fichas para explicar su propósito y la evid
 
 ## HomeLab y NAS
 
+**[Demo descargable de Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center):** compara servicio operativo, falla confirmada y falta de datos, con una muestra ficticia que no se conecta al laboratorio.
+
 ### Jokxer HomeLab · infraestructura, nube privada y recuperación
 
 Estoy construyendo un NAS y laboratorio doméstico sobre una Dell reutilizada con **Debian 13**. Integra almacenamiento en red, Docker, Nextcloud, servicios web de prueba y acceso remoto privado con Tailscale.
@@ -99,11 +101,11 @@ Estoy construyendo un NAS y laboratorio doméstico sobre una Dell reutilizada co
 
 **Corte del 27 de noviembre, Control Center:** implementé 11 vistas iniciales de solo lectura, un explorador histórico y diagnósticos avanzados de hardware, almacenamiento y red. El catálogo comprobado contiene **219 métricas en 9 categorías**. Un intervalo seleccionado no garantiza cobertura completa: el tablero distingue datos ausentes de valores medidos. El panel ya se desplegó por HTTPS privado y después se comprobó una restauración aislada del backend con **9/9 rutas**. [Incidente, correcciones y evidencia](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/continuidad-nas-2026-11-30.md). [Capturas y evidencia](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo).
 
-**Catálogo:** el hosting tiene un piloto validado y una [portada provisional](https://mukien.jokxer.dev/). [Ver el caso del portal académico](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview). SFTP y el portal central de servicios siguen planificados.
+**Catálogo:** la [portada provisional de la Dra. Mu-Kien Sang Ben](https://mukiensang.com/) está en su dominio oficial; el portal editorial sigue en desarrollo. En [File Transfer](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/infraestructura/jokxer-file-transfer.md) se verificó la descarga autenticada de un archivo de prueba de 512 MiB. El portal central de servicios sigue planificado.
 
 **Corte del 3 de diciembre:** recuperé dos respaldos por LAN, concilié 7/7 generaciones en tres medios y comprobé 9/9 servicios principales tras recuperar alimentación. El encendido automático ante cortes no quedó validado: el RTC solo funcionó con alimentación externa. [Caso y límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md).
 
-La seguridad guía las decisiones: Nextcloud permanece privado, las pruebas se aíslan de producción, se conservan intactos el SSD/LVM de 2 TB y el disco de 1 TB con sectores pendientes no se usa para datos críticos.
+Nextcloud permanece privado, las pruebas se aíslan de producción y los discos con señales de deterioro no alojan datos críticos.
 
 - [Plan maestro del HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/PLAN-MAESTRO.md) · [Guía sencilla](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/EN-PALABRAS-SIMPLES.md)
 - [Resumen público con avances y estado](https://github.com/jokxer8/Jokxer-HomeLab-Overview) · [Arquitectura](https://github.com/jokxer8/Jokxer-HomeLab-Overview#infraestructura-desplegada) · [Catálogo de servicios](https://github.com/jokxer8/Jokxer-HomeLab-Overview#catálogo-de-servicios) · [Pruebas de respaldo](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/resultados-de-respaldo.md)
@@ -112,7 +114,7 @@ La seguridad guía las decisiones: Nextcloud permanece privado, las pruebas se a
 
 Primer proyecto de terceros alojado en Jokxer HomeLab. La portada provisional respondió por HTTPS en el corte documentado. El portal completo sigue en desarrollo: trayectoria, biblioteca con materiales autorizados, proyectos, equipo y contacto.
 
-[Ver la portada provisional](https://mukien.jokxer.dev/) · [Caso público](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview) · [Plan maestro](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview/blob/main/PLAN-MAESTRO.md) · [Evidencia](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview/blob/main/docs/avances.md) · [Guía sencilla](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview/blob/main/docs/EN-PALABRAS-SIMPLES.md)
+[Ver la portada provisional](https://mukiensang.com/) · [Caso público](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview) · [Plan maestro](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview/blob/main/PLAN-MAESTRO.md) · [Evidencia](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview/blob/main/docs/avances.md) · [Guía sencilla](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview/blob/main/docs/EN-PALABRAS-SIMPLES.md)
 
 ## Castillo Jokxer
 
