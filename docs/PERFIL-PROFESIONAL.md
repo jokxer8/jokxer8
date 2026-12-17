@@ -48,7 +48,7 @@ Para conocer el trabajo detrás de cada resultado: [mapa académico](https://git
 
 ## Guías y tutoriales
 
-Cada vez disfruto más escribir guías y tutoriales. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) comparto cómo dar el primer paso, practicar con un ejemplo y comprobar el resultado. El catálogo tiene **161 capítulos en 15 guías**, organizadas por tema:
+Cada vez disfruto más escribir guías y tutoriales. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) comparto cómo dar el primer paso, practicar con un ejemplo y comprobar el resultado. El catálogo tiene **173 capítulos en 15 guías**, organizadas por tema:
 
 - **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# completaron sus recorridos y cierran con prácticas fáciles, intermedias y avanzadas.
 - **[Control de versiones](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/control-de-versiones):** Git para guardar y comparar cambios; GitHub para compartirlos, revisarlos y preparar entregas.
