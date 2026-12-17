@@ -16,19 +16,21 @@ Je développe des applications avec **C# et SQL**, j’analyse des données avec
 
 Dans ce **projet d’équipe**, j’ai développé l’application de bureau de zéro en C# avec Windows Forms, conçu l’interface initiale et intégré la base de données SQL Server. Gabriel Galasso et Camila Vasquez ont travaillé sur la base de données ; Gabriel a ensuite ajouté les thèmes clair et sombre et le logo. Ensemble, nous avons choisi d’utiliser une vue SQL pour les rapports. Le bilan documenté fait état de **79 tests fonctionnels réussis sur 79** en laboratoire. L’application n’a pas été mise en production.
 
-[Code source](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Exécuter les tests (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Résultats](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual) · [Contributions de l’équipe (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
+Les tests ont confirmé le rejet d’une deuxième réservation qui chevauche la première pour la même chambre dans un scénario séquentiel. Les réservations simultanées restent à vérifier.
+
+[Code source](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Exécuter les tests (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Exécution CI historique · 79/79](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/38849154210) · [Contributions de l’équipe (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
 
 ### Jokxer NAS Control Center · React, TypeScript et Linux
 
 J’ai créé un tableau de bord en lecture seule qui distingue une panne confirmée d’un indicateur que le système n’a pas pu évaluer. Le tableau de bord opérationnel est relié à mon laboratoire privé. La documentation publique présente l’interface et précise ce qui a été vérifié lors d’un test de restauration en environnement isolé.
 
-[Essayer la démo à télécharger (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Captures de l’interface](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Test de restauration et périmètre (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
+[Ouvrir la démo avec des données fictives (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Captures de l’interface](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Test de restauration et périmètre (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
 ### NovaRetail · Power BI
 
 Dans ce projet individuel, j’ai utilisé des données d’exemple pour comparer le chiffre d’affaires, le bénéfice et les quantités vendues. Le tableau de bord aide à répondre à une question précise : la catégorie qui réalise le plus de ventes est-elle aussi celle qui génère le plus de bénéfices ?
 
-[Rapport (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproduire l’exemple (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Modèle de données et mesures](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Rapport (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproduire l’exemple (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Fiche technique et définition des indicateurs (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
 
 ## Expérience et formation
 
