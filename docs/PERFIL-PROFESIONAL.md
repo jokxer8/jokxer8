@@ -152,7 +152,7 @@ También ejecuté el [diagrama del triángulo en RAPTOR](https://github.com/jokx
 
 [Ver proyecto](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) · [Pruebas funcionales](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md) · [Tablero](https://github.com/users/jokxer8/projects/1)
 
-Proyecto final realizado en equipo con **C#, Windows Forms, .NET Framework 4.8 y SQL Server**. Integra clientes, habitaciones, reservas, servicios, facturación, roles y reportes.
+Proyecto final realizado en equipo con **C#, Windows Forms, .NET Framework 4.8 y SQL Server**. Desarrollé la aplicación desde cero, diseñé la interfaz inicial e integré la base de datos trabajada por Gabriel Galasso y Camila Vasquez. Gabriel incorporó después los temas claro y oscuro y el logotipo. La decisión de usar una vista SQL para los informes y reportes fue del equipo. [Ver los créditos completos](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría).
 
 La versión publicada incluye compilación automatizada en Windows y **79 pruebas funcionales correctas**, ejecutadas localmente y en GitHub Actions. También incorpora almacenamiento de contraseñas con PBKDF2-SHA256 y migración de las cuentas existentes. Las tareas #1–#8 del tablero están completadas; las posibles ampliaciones, como las pruebas de concurrencia y un recorrido visual completo, se detallan en la documentación.
 
