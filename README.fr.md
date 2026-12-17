@@ -22,7 +22,7 @@ Dans ce projet d’équipe, j’ai contribué à l’intégration de l’applica
 
 J’ai créé un tableau de bord en lecture seule qui distingue une panne confirmée d’un indicateur que le système n’a pas pu évaluer. Le tableau de bord opérationnel est relié à mon laboratoire privé. La documentation publique présente l’interface et précise ce qui a été vérifié lors d’un test de restauration en environnement isolé.
 
-[Captures de l’interface](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Test de restauration et périmètre (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
+[Essayer la démo à télécharger (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Captures de l’interface](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Test de restauration et périmètre (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
 ### NovaRetail · Power BI
 
