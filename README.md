@@ -22,7 +22,9 @@ Desarrollo soluciones con **C# y SQL**, convierto datos en indicadores con **Pow
 
 En este **proyecto grupal** desarrollé desde cero la aplicación de escritorio en C# y Windows Forms, diseñé la interfaz inicial e integré la base de datos SQL Server. Gabriel Galasso y Camila Vasquez trabajaron la base de datos; Gabriel añadió después los temas claro y oscuro y el logotipo. En equipo decidimos usar una vista SQL para los informes y reportes. La revisión documentó **79 de 79 pruebas funcionales correctas en laboratorio**, sin despliegue en producción.
 
-[Ver código](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Cómo ejecutar las pruebas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Resultados](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#resultado-actual) · [Aportes del equipo](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
+Una regla probada en secuencia: el sistema rechaza otra reserva que se cruza con una existente para la misma habitación. La prueba entre operadores simultáneos sigue pendiente.
+
+[Ver código](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Cómo ejecutar las pruebas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Ejecución histórica · 79/79](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/38849154210) · [Aportes del equipo](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
 
 <a name="homelab-y-nas"></a>
 
@@ -30,13 +32,13 @@ En este **proyecto grupal** desarrollé desde cero la aplicación de escritorio 
 
 Construí un panel de solo lectura para distinguir una falla confirmada de una métrica que todavía no pudo evaluarse. Se conecta a mi laboratorio privado; abajo puedes ver la interfaz y cómo se verificó la recuperación aislada.
 
-[Probar la demo descargable](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Ver la interfaz](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Cómo está construido](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#nuevo-enfoque-de-arquitectura) · [Pruebas de recuperación y sus límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
+[Abrir la demo con datos ficticios](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Ver la interfaz](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Cómo está construido](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#nuevo-enfoque-de-arquitectura) · [Pruebas de recuperación y sus límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
 ### 3. NovaRetail · Power BI
 
 En esta **práctica individual** usé datos de ejemplo para comparar ventas, utilidad y unidades. El tablero permite investigar si lo que más vende también deja más utilidad, sin confundir las dos métricas.
 
-[Ver el informe](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproducir la muestra con datos ficticios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Revisar el modelo y las medidas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Ver el informe](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproducir la muestra con datos ficticios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Ver la ficha técnica y los indicadores](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
 
 ## Experiencia
 
