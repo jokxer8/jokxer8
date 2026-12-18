@@ -22,10 +22,10 @@ En este perfil comparto lo que voy construyendo durante mi formación: ejercicio
 
 ## Proyectos y evidencia
 
+[Laboratorio de desarrollo práctico](https://github.com/jokxer8/laboratorio-desarrollo-practico): código ejecutable, ruta de 100 ejercicios y resultados de verificación.
+
 | Proyecto | Nivel del hito | Resultado verificable | Siguiente hito |
 |---|---|---|---|
-| 🏨 [Reservas de Hotel](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) | **Validado en pruebas** | [79 de 79 pruebas funcionales correctas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md) en la revisión documentada del 16 de octubre de 2026. | Probar concurrencia entre operadores y completar un recorrido visual. |
-| 📊 [NovaRetail](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail) | **Práctica individual** | [Informe](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) y [ficha de medidas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md), con datos de ejemplo. | Publicar una muestra reproducible sin redistribuir el modelo ni la conexión de trabajo. |
 | 🌐 [Cadena Hotelera · Redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes/proyecto-cadena-hotelera) | **Validado en simulación** | 5 de 5 escenarios conformes según el informe de clase; cuatro sedes y cinco routers. Caso en equipo con Gabriel Galasso. | [Abrir el informe, la matriz y el simulador](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes/proyecto-cadena-hotelera). |
 | 🧰 [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview#resultados-verificables) | **Nube operativa** · Control Center desplegado por HTTPS privado | Restauración aislada de Nextcloud y de una web de muestra; [interfaz navegable y consultas privadas de telemetría e histórico comprobadas](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo). | [Reinicio y apagado preventivo comprobados](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md); faltan recuperar la VPN de Windows, restaurar las copias recientes y [el ciclo programado de respaldos](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/resultados-de-respaldo.md#qué-falta-validar). |
 | 📚 [Portal de la Dra. Mu-kien Sang Ben](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview) | **Portada provisional publicada** | Primer sitio de terceros alojado en HomeLab; HTTPS validado. | Desarrollar y revisar trayectoria, biblioteca, proyectos, equipo y contacto. |
@@ -48,7 +48,7 @@ Para conocer el trabajo detrás de cada resultado: [mapa académico](https://git
 
 ## Guías y tutoriales
 
-Cada vez disfruto más escribir guías y tutoriales. En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) comparto cómo dar el primer paso, practicar con un ejemplo y comprobar el resultado. El catálogo tiene **173 capítulos en 15 guías**, organizadas por tema:
+En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) escribo guías y tutoriales para dar el primer paso, practicar con un ejemplo y comprobar el resultado. El catálogo mantiene el avance vigente, organizado por tema:
 
 - **[Programación](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/programacion):** Algoritmia, C, C++ y C# completaron sus recorridos y cierran con prácticas fáciles, intermedias y avanzadas.
 - **[Control de versiones](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/control-de-versiones):** Git para guardar y comparar cambios; GitHub para compartirlos, revisarlos y preparar entregas.
@@ -60,6 +60,8 @@ Cada vez disfruto más escribir guías y tutoriales. En [En palabras simples](ht
 El [Plan Maestro](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/PLAN-MAESTRO.md) separa lo publicado, lo que viene después y las pruebas que siguen pendientes.
 
 ## Mi recorrido académico
+
+[HotelReservas](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) y [NovaRetail](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail) se conservan aquí como trabajos de clase, con sus aportes y pruebas respectivos. La práctica SQL de NovaRetail es una demostración independiente del informe de Power BI.
 
 El [portafolio](https://github.com/jokxer8/soluciones-programacion-academica) reúne **12 de 16 materias documentadas**, dentro de un índice académico numerado del 00 al 15. En el README principal, estas materias aparecen como **Completado** dentro del alcance publicado; las materias aún sin contenido se marcan como **Pendiente**. Estos estados describen la documentación disponible y no representan calificaciones institucionales. En [Fundamentos de Redes](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/07-fundamentos-de-redes) puedes abrir las entregas, el material de estudio y siete simuladores.
 

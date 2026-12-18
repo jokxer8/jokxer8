@@ -12,13 +12,17 @@ Je développe des applications avec **C# et SQL**, j’analyse des données avec
 
 ## Projets sélectionnés
 
-### Réservations d’hôtel · C# et SQL Server
+### En palabras simples · Guides pratiques
 
-Dans ce **projet d’équipe**, j’ai développé l’application de bureau de zéro en C# avec Windows Forms, conçu l’interface initiale et intégré la base de données SQL Server. Gabriel Galasso et Camila Vasquez ont travaillé sur la base de données ; Gabriel a ensuite ajouté les thèmes clair et sombre et le logo. Ensemble, nous avons choisi d’utiliser une vue SQL pour les rapports. Le bilan documenté fait état de **79 tests fonctionnels réussis sur 79** en laboratoire. L’application n’a pas été mise en production.
+Je rédige des guides en espagnol pour aider les débutants à comprendre une notion, à essayer un exemple et à vérifier le résultat. Chaque parcours indique les vérifications réalisées et celles qui restent à faire.
 
-Les tests ont confirmé le rejet d’une deuxième réservation qui chevauche la première pour la même chambre dans un scénario séquentiel. Les réservations simultanées restent à vérifier.
+[Parcourir les guides (en espagnol)](https://github.com/jokxer8/guias-en-palabras-simples)
 
-[Code source](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Exécuter les tests (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Exécution CI historique · 79/79](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/38849154210) · [Contributions de l’équipe (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
+### Laboratoire de développement pratique · Code et tests
+
+Je réalise de petits programmes que les lecteurs peuvent exécuter et tester eux-mêmes. La feuille de route distingue les développements publiés de ceux déjà vérifiés.
+
+[Voir le code](https://github.com/jokxer8/laboratorio-desarrollo-practico) · [Feuille de route des 100 projets (en espagnol)](https://github.com/jokxer8/laboratorio-desarrollo-practico/blob/main/PLAN-MAESTRO.md) · [Résultats des tests (en espagnol)](https://github.com/jokxer8/laboratorio-desarrollo-practico/blob/main/VERIFICACION.md)
 
 ### Jokxer NAS Control Center · React, TypeScript et Linux
 
@@ -26,11 +30,9 @@ J’ai créé un tableau de bord en lecture seule qui distingue une panne confir
 
 [Ouvrir la démo avec des données fictives (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Captures de l’interface](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Test de restauration et périmètre (en espagnol)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
-### NovaRetail · Power BI
+## Travaux universitaires
 
-Dans ce projet individuel, j’ai utilisé des données d’exemple pour comparer le chiffre d’affaires, le bénéfice et les quantités vendues. Le tableau de bord aide à répondre à une question précise : la catégorie qui réalise le plus de ventes est-elle aussi celle qui génère le plus de bénéfices ?
-
-[Rapport (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproduire l’exemple (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Fiche technique et définition des indicateurs (en espagnol)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Réservations d’hôtel](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) est un projet de groupe en C# et SQL Server, avec les contributions et les tests en laboratoire documentés. [NovaRetail](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail) est un travail individuel sur Power BI ; son exercice SQL est une démonstration distincte. Les deux restent dans mon [portfolio universitaire](https://github.com/jokxer8/soluciones-programacion-academica).
 
 ## Expérience et formation
 

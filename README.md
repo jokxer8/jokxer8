@@ -18,27 +18,29 @@ Desarrollo soluciones con **C# y SQL**, convierto datos en indicadores con **Pow
 
 <a name="mis-aportes-en-tres-recorridos"></a>
 
-### 1. Reservas de Hotel · C# y SQL Server
+### 1. En palabras simples · Guías y prácticas
 
-En este **proyecto grupal** desarrollé desde cero la aplicación de escritorio en C# y Windows Forms, diseñé la interfaz inicial e integré la base de datos SQL Server. Gabriel Galasso y Camila Vasquez trabajaron la base de datos; Gabriel añadió después los temas claro y oscuro y el logotipo. En equipo decidimos usar una vista SQL para los informes y reportes. La revisión documentó **79 de 79 pruebas funcionales correctas en laboratorio**, sin despliegue en producción.
+Escribo guías para que alguien que empieza pueda entender un concepto, practicarlo con un ejemplo y comprobar si obtuvo el resultado esperado. Los recorridos van por tema e indican qué se probó y qué sigue pendiente.
 
-Una regla probada en secuencia: el sistema rechaza otra reserva que se cruza con una existente para la misma habitación. La prueba entre operadores simultáneos sigue pendiente.
+[Elegir una guía](https://github.com/jokxer8/guias-en-palabras-simples) · [Proponer una mejora](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/CONTRIBUTING.md)
 
-[Ver código](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [Cómo ejecutar las pruebas](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Ejecución histórica · 79/79](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/38849154210) · [Aportes del equipo](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
+### 2. Laboratorio de desarrollo práctico · Código y pruebas
+
+Estoy construyendo una colección de programas pequeños para aprender haciendo. Cada desarrollo tiene una ruta para ejecutarlo y una comprobación concreta; el Plan Maestro distingue lo publicado de lo validado.
+
+[Ver el código](https://github.com/jokxer8/laboratorio-desarrollo-practico) · [Plan de 100 desarrollos](https://github.com/jokxer8/laboratorio-desarrollo-practico/blob/main/PLAN-MAESTRO.md) · [Pruebas y resultados](https://github.com/jokxer8/laboratorio-desarrollo-practico/blob/main/VERIFICACION.md)
 
 <a name="homelab-y-nas"></a>
 
-### 2. Jokxer NAS Control Center · React, TypeScript y Linux
+### 3. Jokxer NAS Control Center · React, TypeScript y Linux
 
 Construí un panel de solo lectura para distinguir una falla confirmada de una métrica que todavía no pudo evaluarse. Se conecta a mi laboratorio privado; abajo puedes ver la interfaz y cómo se verificó la recuperación aislada.
 
 [Abrir la demo con datos ficticios](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Ver la interfaz](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Cómo está construido](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#nuevo-enfoque-de-arquitectura) · [Pruebas de recuperación y sus límites](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
-### 3. NovaRetail · Power BI
+## Trabajos de clase
 
-En esta **práctica individual** usé datos de ejemplo para comparar ventas, utilidad y unidades. El tablero permite investigar si lo que más vende también deja más utilidad, sin confundir las dos métricas.
-
-[Ver el informe](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproducir la muestra con datos ficticios](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Ver la ficha técnica y los indicadores](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[HotelReservas](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) es un proyecto grupal de C# y SQL Server con autoría y pruebas de laboratorio documentadas. [NovaRetail](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail) es una práctica individual de Power BI; su muestra SQL se presenta por separado. Ambos se conservan como evidencia académica en el [portafolio de materias](https://github.com/jokxer8/soluciones-programacion-academica).
 
 ## Experiencia
 
@@ -48,7 +50,7 @@ He coordinado entregas y documentación en proyectos institucionales, organizado
 
 ### Guías visuales «En palabras simples»
 
-En [En palabras simples](https://github.com/jokxer8/guias-en-palabras-simples) escribo guías para aprender tecnología desde cero: un ejemplo, una práctica y una forma de comprobar el resultado.
+[Consulta el catálogo por categorías](https://github.com/jokxer8/guias-en-palabras-simples) para elegir tu punto de partida.
 
 <a name="mi-recorrido-académico"></a>
 
