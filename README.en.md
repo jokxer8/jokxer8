@@ -12,13 +12,17 @@ I build software with **C# and SQL**, turn data into useful metrics with **Power
 
 ## Selected projects
 
-### Hotel Reservations · C# and SQL Server
+### En palabras simples · Practical guides
 
-For this **team project**, I built the desktop application from scratch in C# and Windows Forms, designed the initial interface, and integrated the SQL Server database. Gabriel Galasso and Camila Vasquez worked on the database; Gabriel later added light and dark themes and the logo. As a team, we chose to use a SQL view for reporting. The documented lab run passed **79 of 79 functional tests**. The application was not deployed to production.
+I write Spanish-language guides for readers starting from scratch. Each route gives readers an example to try and explains how to check the result, including what has not yet been tested.
 
-The lab confirmed that a second, overlapping booking for the same room is rejected when submitted in sequence. Concurrent bookings are not yet verified.
+[Browse the guides (Spanish)](https://github.com/jokxer8/guias-en-palabras-simples)
 
-[Source code](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final/HotelReservas) · [How to run the tests (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) · [Historical CI run · 79/79](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/38849154210) · [Team contributions (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/06-bases-de-datos/hotel-reservas-proyecto-final/README.md#autoría)
+### Practical development lab · Code and tests
+
+I build small programs readers can run and test themselves. The roadmap separates published work from verified results.
+
+[Browse the code](https://github.com/jokxer8/laboratorio-desarrollo-practico) · [100-project roadmap (Spanish)](https://github.com/jokxer8/laboratorio-desarrollo-practico/blob/main/PLAN-MAESTRO.md) · [Test evidence (Spanish)](https://github.com/jokxer8/laboratorio-desarrollo-practico/blob/main/VERIFICACION.md)
 
 ### Jokxer NAS Control Center · React, TypeScript and Linux
 
@@ -26,11 +30,9 @@ I built a read-only dashboard that distinguishes a confirmed failure from a metr
 
 [Open the demo with sample data (Spanish)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center) · [Interface screenshots](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md#vista-del-aplicativo) · [Recovery test and scope (Spanish)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
-### NovaRetail · Power BI
+## Coursework
 
-In this individual project, I used sample data to compare sales, profit and units sold. The dashboard helps answer a practical question: does the category with the highest sales also generate the most profit?
-
-[Report (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/evidencias/informe-novaretail.pdf) · [Reproduce the sample (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail/demo) · [Technical notes and metric definitions (Spanish)](https://github.com/jokxer8/soluciones-programacion-academica/blob/main/09-inteligencia-de-negocios/07-novaretail/MODELO.md)
+[Hotel Reservations](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/06-bases-de-datos/hotel-reservas-proyecto-final) is a group assignment in C# and SQL Server with documented credits and lab tests. [NovaRetail](https://github.com/jokxer8/soluciones-programacion-academica/tree/main/09-inteligencia-de-negocios/07-novaretail) is an individual Power BI assignment; its SQL exercise is a separate demonstration. Both remain in my [academic portfolio](https://github.com/jokxer8/soluciones-programacion-academica).
 
 ## Experience and education
 
