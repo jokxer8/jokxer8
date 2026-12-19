@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Kelvin César Del Castillo Torres</title><desc id="desc">Développement logiciel. Données et infrastructure. GUIDES · LABORATOIRE · HOMELAB.</desc>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0d192d"/><stop offset="1" stop-color="#142f43"/></linearGradient>
+ <linearGradient id="work" x2="1" y2="1"><stop stop-color="#132d42"/><stop offset="1" stop-color="#102033"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#8aacc2" stroke-opacity=".14"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="328" rx="22" fill="url(#base)" stroke="#2a5166" stroke-width="2"/>
+<path d="M26 26h19M26 26v19M26 304h19m-19 0v-19" fill="none" stroke="#557b83" stroke-width="1.4"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+ <rect x="54" y="44" width="35" height="3" rx="1.5" fill="#79e6c5"/>
+ <text x="100" y="50" fill="#88e9cd" font-size="16" font-weight="700" letter-spacing="2.5">PORTFOLIO TECHNIQUE</text>
+ <g fill="#fff9f0" font-weight="700" font-size="60" letter-spacing="-1.6">
+ <text x="52" y="120">Kelvin César</text>
+ <text x="52" y="180">Del Castillo Torres</text>
+ </g>
+ <path d="M54 205h44" stroke="#79e6c5" stroke-width="3" stroke-linecap="round"/>
+ <text x="53" y="242" fill="#e0edf4" font-size="25" font-weight="700">Développement logiciel</text>
+ <text x="53" y="276" fill="#bfd2df" font-size="25">Données et infrastructure</text>
+ <rect x="651" y="26" width="322" height="278" rx="16" fill="url(#work)" stroke="#446476"/>
+ <rect x="652" y="27" width="320" height="276" rx="15" fill="url(#grid)"/>
+ <path d="M674 74h276" stroke="#436477"/>
+ <rect x="675" y="45" width="21" height="17" rx="4" fill="#244d55" stroke="#6fbcaa"/>
+ <path d="m680 50 4 3.5-4 3.5m7 0h4" fill="none" stroke="#93e8ce" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="706" y="59" fill="#ddedf5" font-size="15" font-weight="700" letter-spacing="2.4">JOKXER</text>
+ <circle cx="925" cy="53" r="3" fill="#79e6c5"/><circle cx="936" cy="53" r="3" fill="#a6ccff"/><circle cx="947" cy="53" r="3" fill="#ffa09a"/>
+ <path d="M686 112v146" stroke="#64869a" stroke-width="1.4" stroke-dasharray="2 5"/>
+ <rect x="704" y="92" width="246" height="52" rx="9" fill="#13263a" stroke="#46657a"/>
+ <path d="M687 118h17" stroke="#79e6c5" stroke-opacity=".65"/><circle cx="686" cy="118" r="4.5" fill="#79e6c5"/>
+ <rect x="715" y="100" width="37" height="36" rx="8" fill="#79e6c5" fill-opacity=".13"/>
+ <g transform="translate(733.5 118)" fill="none" stroke="#79e6c5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-10-9H-3Q0-9 0-5Q0-9 3-9H10V7H3Q0 7 0 10Q0 7-3 7H-10Z M0-5V10"/></g>
+ <text x="765" y="124" fill="#eff7fb" font-size="15" font-weight="700" letter-spacing="1">GUIDES</text>
+
+ <rect x="704" y="157" width="246" height="52" rx="9" fill="#13263a" stroke="#46657a"/>
+ <path d="M687 183h17" stroke="#a6ccff" stroke-opacity=".65"/><circle cx="686" cy="183" r="4.5" fill="#a6ccff"/>
+ <rect x="715" y="165" width="37" height="36" rx="8" fill="#a6ccff" fill-opacity=".13"/>
+ <g transform="translate(733.5 183)" fill="none" stroke="#a6ccff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-5-6l-6 6 6 6m10-12 6 6-6 6M2-10l-4 20"/></g>
+ <text x="765" y="189" fill="#eff7fb" font-size="15" font-weight="700" letter-spacing="1">LABORATOIRE</text>
+
+ <rect x="704" y="222" width="246" height="52" rx="9" fill="#13263a" stroke="#46657a"/>
+ <path d="M687 248h17" stroke="#ffa09a" stroke-opacity=".65"/><circle cx="686" cy="248" r="4.5" fill="#ffa09a"/>
+ <rect x="715" y="230" width="37" height="36" rx="8" fill="#ffa09a" fill-opacity=".13"/>
+ <g transform="translate(733.5 248)" fill="none" stroke="#ffa09a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-9" width="22" height="7" rx="2"/><rect x="-11" y="2" width="22" height="7" rx="2"/><path d="M-7-5.5h1m-1 11h1M3-5.5h4M3 5.5h4"/></g>
+ <text x="765" y="254" fill="#eff7fb" font-size="15" font-weight="700" letter-spacing="1">HOMELAB</text>
+
+</g>
+</svg>

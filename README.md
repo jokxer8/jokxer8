@@ -1,12 +1,12 @@
 <div align="center">
 
-<h1 align="center"><img src="assets/readme-banners/perfil.svg" alt="Kelvin César Del Castillo Torres" width="100%"></h1>
-
-### Desarrollo de software · Datos · Infraestructura
+<h1 align="center"><img src="assets/readme-banners/portafolio.es.svg" alt="Kelvin César Del Castillo Torres. Desarrollo de software, datos e infraestructura. Guías, Laboratorio y HomeLab." width="100%"></h1>
 
 **Español** · [English](README.en.md) · [Français](README.fr.md)
 
 [Proyectos y evidencia](#proyectos-y-evidencia) · [Perfil detallado](docs/PERFIL-PROFESIONAL.md) · [Guías](#guías-visuales-en-palabras-simples) · [Contacto](#contacto)
+
+**[Práctica de Git](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/control-de-versiones/git/capitulos/01-primer-historial-local.md) · [Ejecutar una app en C#](https://github.com/jokxer8/laboratorio-desarrollo-practico/tree/main/lenguajes/csharp/03-conversor-temperatura) · [Demo del NAS](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center)**
 
 </div>
 
