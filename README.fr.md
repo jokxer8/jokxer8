@@ -8,6 +8,8 @@
 
 </div>
 
+[Carte des projets (espagnol)](docs/MAPA-DE-PROYECTOS.md)
+
 Je développe des applications avec **C# et SQL**, j’analyse des données avec **Power BI** et je crée des outils de supervision pour mon laboratoire personnel sous **Linux et Docker**. Je coordonne aussi des projets technologiques et rédige des guides pratiques qui permettent de vérifier les résultats étape par étape.
 
 ## Projets sélectionnés

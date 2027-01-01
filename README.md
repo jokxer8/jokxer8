@@ -4,7 +4,7 @@
 
 **Español** · [English](README.en.md) · [Français](README.fr.md)
 
-[Proyectos y evidencia](#proyectos-y-evidencia) · [Perfil detallado](docs/PERFIL-PROFESIONAL.md) · [Guías](#guías-visuales-en-palabras-simples) · [Contacto](#contacto)
+[Proyectos y evidencia](#proyectos-y-evidencia) · [Mapa de proyectos](docs/MAPA-DE-PROYECTOS.md) · [Perfil detallado](docs/PERFIL-PROFESIONAL.md) · [Guías](#guías-visuales-en-palabras-simples) · [Contacto](#contacto)
 
 **[Práctica de Git](https://github.com/jokxer8/guias-en-palabras-simples/blob/main/control-de-versiones/git/capitulos/01-primer-historial-local.md) · [Ejecutar una app en C#](https://github.com/jokxer8/laboratorio-desarrollo-practico/tree/main/lenguajes/csharp/03-conversor-temperatura) · [Demo del NAS](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/demos/control-center)**
 
@@ -57,7 +57,7 @@ He coordinado entregas y documentación en proyectos institucionales, organizado
 - **[Portafolio académico](https://github.com/jokxer8/soluciones-programacion-academica):** ejercicios individuales, trabajos en equipo y conexiones entre materias.
 - **[Jokxer.dev](https://jokxer.dev/):** el recorrido de mis proyectos y mi trabajo profesional.
 - <a name="portal-académico-de-la-dra-mu-kien-sang-ben"></a><a name="castillo-jokxer"></a><a name="sitio-web-y-jokxer-collaborators"></a> **[Más casos y aportes](docs/PERFIL-PROFESIONAL.md#proyectos-y-evidencia):** portal de la Dra. Mu-Kien Sang Ben, Jokxer Collaborators, Luanti y otros proyectos.
-- <a name="tres-aplicaciones-tres-identidades"></a><a name="cinco-aplicaciones-cinco-identidades"></a><a name="seis-aplicaciones-seis-identidades"></a><a name="siete-aplicaciones-siete-identidades"></a> **[Galería de las siete aplicaciones](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md):** identidades visuales y capturas.
+- <a name="tres-aplicaciones-tres-identidades"></a><a name="cinco-aplicaciones-cinco-identidades"></a><a name="seis-aplicaciones-seis-identidades"></a><a name="siete-aplicaciones-siete-identidades"></a> **[Galería de las ocho identidades](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/diseno/identidades-jokxer.md):** identidades visuales y capturas.
 - **[Plan Maestro](PLAN-MAESTRO.md):** qué evidencia existe y qué falta comprobar.
 
 ## Contacto
