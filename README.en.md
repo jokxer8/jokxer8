@@ -8,6 +8,8 @@
 
 </div>
 
+[Project map (Spanish)](docs/MAPA-DE-PROYECTOS.md)
+
 I build software with **C# and SQL**, turn data into useful metrics with **Power BI**, and develop tools to monitor my home lab with **Linux and Docker**. I also coordinate technology projects and write hands-on guides that show readers how to verify their results.
 
 ## Selected projects
