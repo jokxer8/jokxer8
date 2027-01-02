@@ -10,11 +10,11 @@ La navegación debe ser clara desde la portada hasta la evidencia. Cada proyecto
 | --- | --- |
 | Portada | Título legible, propósito, estado verificable y accesos a documentación y evidencia. |
 | Navegación | Enlaces descriptivos, rutas coherentes y separación de contenido público y privado. |
-| Galerías | Una sola cuadrícula por colección; dos columnas para capturas de aplicaciones, con relación de aspecto y tamaño uniformes. Si queda una ficha sola, centrarla sin inventar una aplicación. |
-| Fichas visuales | Nombre, miniatura, función, estado, base tecnológica y acceso a la evidencia, siempre en el mismo orden. |
-| Capturas | Conservar las originales; generar miniaturas proporcionales sin recortar ni deformar, y etiquetar el corte histórico. No mostrar información sensible. |
+| Galerías | Una sola cuadrícula por colección. En HomeLab, tres columnas de igual ancho; respetar la misma escala incluso en la última fila, dejando posiciones libres sin inventar aplicaciones. |
+| Fichas visuales | Nombre, logotipo identificable de tamaño destacado, captura independiente, función, estado, base tecnológica y acceso a la evidencia, siempre en el mismo orden. |
+| Capturas | Conservar los originales; mostrar logotipos y capturas por separado, con enlaces directos que permitan abrirlos en tamaño completo, sin recortar ni deformar; etiquetar el corte histórico. No mostrar información sensible. |
 | Diagramas | Una idea concreta, texto con contraste, acentos correctos y lectura razonable en móvil. No presentar planes o simulaciones como resultados. |
-| Tablas | Alineación consistente; evitar tablas separadas que imitan una sola cuadrícula o celdas decorativas vacías. |
+| Tablas | Alineación consistente; evitar tablas separadas que imitan una sola cuadrícula o celdas decorativas vacías, salvo las posiciones libres necesarias para conservar la cuadrícula de aplicaciones. |
 
 ## Control de calidad antes de publicar
 
@@ -27,4 +27,4 @@ La navegación debe ser clara desde la portada hasta la evidencia. Cada proyecto
 - [ ] Diferenciar la revisión del archivo de la revisión real en GitHub. No declarar una vista revisada cuando no se pudo abrir.
 - [ ] Corregir los defectos detectados y volver a comprobar antes de cerrar la entrega.
 
-Ejemplo de referencia: [vitrina de las aplicaciones de HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/docs/aplicaciones), con capturas históricas, miniaturas uniformes y fichas enlazadas.
+Ejemplo de referencia: [vitrina de las aplicaciones de HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview/tree/main/docs/aplicaciones), con tres columnas uniformes, logotipos destacados, capturas históricas ampliables y fichas enlazadas.
